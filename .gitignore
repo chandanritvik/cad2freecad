@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.pytest_cache/
+*.FCStd
+*.FCBak
+*.report.md
+*.report.json
+.DS_Store
+benchmark/results*/

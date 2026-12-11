@@ -1,0 +1,89 @@
+name: test
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  FREECAD: "26.3"
+
+jobs:
+  core:
+    # What needs neither FreeCAD nor cadmpeg, on the oldest and the newest Python.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.9", "3.14"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install ".[test]" pyflakes
+      - run: pyflakes cad2freecad tests
+      - run: pytest -q tests/test_core.py
+
+  whole:
+    # The whole way, with a real FreeCAD: set-up, sample files, edits.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            file: FreeCAD_26.3-Linux-x86_64.AppImage
+            sha256: e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2
+          - os: windows-latest
+            file: FreeCAD_26.3-Windows-x86_64.7z
+            sha256: 097f7bb05e43770583599ed9f079ae3a70649be23a776fa7c426cb33c3413a5a
+          - os: macos-latest
+            file: FreeCAD_26.3-macOS15-arm64.dmg
+            sha256: ae6e50eac61e826b7beb48502f612f7ab7b28c0306a79f4e6c9625f047dfbb42
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: download
+          key: ${{ matrix.file }}
+      - name: Download FreeCAD
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p download
+          curl -fsSL -o "download/${{ matrix.file }}" "https://github.com/FreeCAD/FreeCAD/releases/download/$FREECAD/${{ matrix.file }}"
+      - name: Check and unpack FreeCAD
+        run: |
+          python -c "import hashlib, sys; d = hashlib.sha256(open(sys.argv[1], 'rb').read()).hexdigest(); sys.exit(d != sys.argv[2] and 'wrong checksum ' + d)" "download/${{ matrix.file }}" "${{ matrix.sha256 }}"
+          case "$RUNNER_OS" in
+            Linux)
+              sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libopengl0
+              cd "$HOME" && chmod +x "$GITHUB_WORKSPACE/download/${{ matrix.file }}" && "$GITHUB_WORKSPACE/download/${{ matrix.file }}" --appimage-extract > /dev/null
+              printf '#!/bin/sh\nexec "%s/squashfs-root/AppRun" freecadcmd "$@"\n' "$HOME" > freecadcmd && chmod +x freecadcmd
+              echo "FREECADCMD=$HOME/freecadcmd" >> "$GITHUB_ENV" ;;
+            Windows)
+              7z x -y -o"$RUNNER_TEMP/fc" "download/${{ matrix.file }}" > /dev/null
+              echo "FREECADCMD=$(cygpath -w "$(ls -d "$RUNNER_TEMP"/fc/*/bin/freecadcmd.exe)")" >> "$GITHUB_ENV" ;;
+            macOS)
+              hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/mnt" "download/${{ matrix.file }}" > /dev/null
+              ditto "$RUNNER_TEMP/mnt/FreeCAD.app" "$RUNNER_TEMP/FreeCAD.app" && hdiutil detach "$RUNNER_TEMP/mnt"
+              echo "FREECADCMD=$RUNNER_TEMP/FreeCAD.app/Contents/Resources/bin/freecadcmd" >> "$GITHUB_ENV" ;;
+          esac
+      - run: pip install ".[test]"
+      - run: cad2freecad --setup
+      - run: cad2freecad tests/samples -o "out dir" -j 3 --strict
+      - run: pytest -q -rs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports-${{ matrix.os }}
+          path: "out dir/*.report.md"

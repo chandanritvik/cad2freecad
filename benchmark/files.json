@@ -1,0 +1,2828 @@
+[
+{
+"id": "held_000",
+"split": "held-out",
+"repository": "310weber/voron_mods",
+"licence": "GPL-3.0",
+"path": "pi_fiber_optic_leds/Pi Fiber Optic LEDs v13.f3d",
+"git_blob": "4601b97054c6036295488a4c992115ba0a1709db",
+"url": "https://raw.githubusercontent.com/310weber/voron_mods/main/pi_fiber_optic_leds/Pi%20Fiber%20Optic%20LEDs%20v13.f3d"
+},
+{
+"id": "held_001",
+"split": "held-out",
+"repository": "310weber/voron_mods",
+"licence": "GPL-3.0",
+"path": "iec-gs_mains_inlet_cover/IEC-GS Mains Inlet Cover v3.f3d",
+"git_blob": "c4c2199f147b260886e90e869079ae1bb54b6f15",
+"url": "https://raw.githubusercontent.com/310weber/voron_mods/main/iec-gs_mains_inlet_cover/IEC-GS%20Mains%20Inlet%20Cover%20v3.f3d"
+},
+{
+"id": "held_002",
+"split": "held-out",
+"repository": "310weber/voron_mods",
+"licence": "GPL-3.0",
+"path": "cable_frame_anchor_90deg/Cable Frame Anchor 90deg v5.f3d",
+"git_blob": "2e2ffac5ad0c1bd6e432d0e98bb7b824f07f03d4",
+"url": "https://raw.githubusercontent.com/310weber/voron_mods/main/cable_frame_anchor_90deg/Cable%20Frame%20Anchor%2090deg%20v5.f3d"
+},
+{
+"id": "held_003",
+"split": "held-out",
+"repository": "310weber/voron_mods",
+"licence": "GPL-3.0",
+"path": "pi_fiber_optic_leds/Voron v2.4 Front Skirt Fiber Optic Insert v6.f3d",
+"git_blob": "07bdb259f2f6b1fb358774749037f1c975b0b063",
+"url": "https://raw.githubusercontent.com/310weber/voron_mods/main/pi_fiber_optic_leds/Voron%20v2.4%20Front%20Skirt%20Fiber%20Optic%20Insert%20v6.f3d"
+},
+{
+"id": "held_004",
+"split": "held-out",
+"repository": "AdamLaskoi/my_3Dmodels",
+"licence": "CC0-1.0",
+"path": "SG90_Micro Servo 9g v1.f3d",
+"git_blob": "5e5211be09fde3489544d8638ba1bb3468b0b381",
+"url": "https://raw.githubusercontent.com/AdamLaskoi/my_3Dmodels/master/SG90_Micro%20Servo%209g%20v1.f3d"
+},
+{
+"id": "dev_005",
+"split": "development",
+"repository": "ArjiJethin/NightGoggles_Prototype",
+"licence": "MIT",
+"path": "Goggles v2.0 Updated.f3d",
+"git_blob": "0e60b3c31038582d45b401eba26542d5230e930a",
+"url": "https://raw.githubusercontent.com/ArjiJethin/NightGoggles_Prototype/main/Goggles%20v2.0%20Updated.f3d"
+},
+{
+"id": "dev_006",
+"split": "development",
+"repository": "ArjiJethin/NightGoggles_Prototype",
+"licence": "MIT",
+"path": "Goggles v2.5 Coloured.f3d",
+"git_blob": "af5ac7f3f2941c49998ae9d90004f87b51c443b5",
+"url": "https://raw.githubusercontent.com/ArjiJethin/NightGoggles_Prototype/main/Goggles%20v2.5%20Coloured.f3d"
+},
+{
+"id": "dev_007",
+"split": "development",
+"repository": "ArjiJethin/NightGoggles_Prototype",
+"licence": "MIT",
+"path": "Building components/cylinder.f3d",
+"git_blob": "403b088aca786b27dd7a6817d683767fd9411ff6",
+"url": "https://raw.githubusercontent.com/ArjiJethin/NightGoggles_Prototype/main/Building%20components/cylinder.f3d"
+},
+{
+"id": "dev_008",
+"split": "development",
+"repository": "ArjiJethin/NightGoggles_Prototype",
+"licence": "MIT",
+"path": "Electronic Parts/Battery.f3d",
+"git_blob": "e080a71d0674614cf2ab76bdbfe5711b0c25292b",
+"url": "https://raw.githubusercontent.com/ArjiJethin/NightGoggles_Prototype/main/Electronic%20Parts/Battery.f3d"
+},
+{
+"id": "dev_009",
+"split": "development",
+"repository": "ChrisChrisLoLo/pusheenz40",
+"licence": "GPL-3.0",
+"path": "case/simple_rails/pusheenz40 low tolerance v2 v8.f3d",
+"git_blob": "08cccbe113f6f26da0c7552c8e668a6a1895d406",
+"url": "https://raw.githubusercontent.com/ChrisChrisLoLo/pusheenz40/main/case/simple_rails/pusheenz40%20low%20tolerance%20v2%20v8.f3d"
+},
+{
+"id": "dev_010",
+"split": "development",
+"repository": "ChrisChrisLoLo/pusheenz40",
+"licence": "GPL-3.0",
+"path": "case/inverted_rails/pusheenz40 low tolerance v5.f3d",
+"git_blob": "28c7c6b66988963d226eede6f3b12027e03ee3ee",
+"url": "https://raw.githubusercontent.com/ChrisChrisLoLo/pusheenz40/main/case/inverted_rails/pusheenz40%20low%20tolerance%20v5.f3d"
+},
+{
+"id": "held_011",
+"split": "held-out",
+"repository": "DeBau/VoronMods",
+"licence": "GPL-3.0",
+"path": "Top Bowden Guide/CAD/Bowden_Guide_360_Joint_20mm.f3d",
+"git_blob": "7a926fffcfa70c912323f1413710b63963a0f86e",
+"url": "https://raw.githubusercontent.com/DeBau/VoronMods/main/Top%20Bowden%20Guide/CAD/Bowden_Guide_360_Joint_20mm.f3d"
+},
+{
+"id": "held_012",
+"split": "held-out",
+"repository": "DeBau/VoronMods",
+"licence": "GPL-3.0",
+"path": "Top Bowden Guide/CAD/Bowden_360_joint_Voron_Style_BSP.f3d",
+"git_blob": "0f023893bd522e386ab49628e46b9466e82e914a",
+"url": "https://raw.githubusercontent.com/DeBau/VoronMods/main/Top%20Bowden%20Guide/CAD/Bowden_360_joint_Voron_Style_BSP.f3d"
+},
+{
+"id": "held_013",
+"split": "held-out",
+"repository": "DeanDiasti/fusion-cli",
+"licence": "GPL-3.0",
+"path": "tests/fixtures/native-camera-playback.f3d",
+"git_blob": "35999d31935262211f05ef94e44be90eecd6cf90",
+"url": "https://raw.githubusercontent.com/DeanDiasti/fusion-cli/main/tests/fixtures/native-camera-playback.f3d"
+},
+{
+"id": "held_014",
+"split": "held-out",
+"repository": "Deejpotter/idex-3d-printer",
+"licence": "MIT",
+"path": "cad/idex-printer-assembly.f3d",
+"git_blob": "470c13033a8b4492c09c1f750f01e3e410d3c4fe",
+"url": "https://raw.githubusercontent.com/Deejpotter/idex-3d-printer/main/cad/idex-printer-assembly.f3d"
+},
+{
+"id": "dev_015",
+"split": "development",
+"repository": "Degas01/bio-inspired_ornithopter",
+"licence": "MIT",
+"path": "robin_source/models/updated_sim_files/Wing_Feathers only.f3d",
+"git_blob": "6a52449ecb7ec97a558e7618e41a919df656670f",
+"url": "https://raw.githubusercontent.com/Degas01/bio-inspired_ornithopter/main/robin_source/models/updated_sim_files/Wing_Feathers%20only.f3d"
+},
+{
+"id": "dev_016",
+"split": "development",
+"repository": "Degas01/bio-inspired_ornithopter",
+"licence": "MIT",
+"path": "robin_source/models/updated_sim_files/REDO Feather Single Right Wing two components.f3d",
+"git_blob": "42d93241c97a2593128125d5aac6ff93364c67b6",
+"url": "https://raw.githubusercontent.com/Degas01/bio-inspired_ornithopter/main/robin_source/models/updated_sim_files/REDO%20Feather%20Single%20Right%20Wing%20two%20components.f3d"
+},
+{
+"id": "dev_017",
+"split": "development",
+"repository": "Degas01/bio-inspired_ornithopter",
+"licence": "MIT",
+"path": "robin_source/models/tail_prototype/Tail 1 component.f3d",
+"git_blob": "85c8f9ff92f49ea7571902bb8fe9bcd840d474ae",
+"url": "https://raw.githubusercontent.com/Degas01/bio-inspired_ornithopter/main/robin_source/models/tail_prototype/Tail%201%20component.f3d"
+},
+{
+"id": "dev_018",
+"split": "development",
+"repository": "Degas01/bio-inspired_ornithopter",
+"licence": "MIT",
+"path": "robin_source/models/updated_sim_files/Wing_Frame only.f3d",
+"git_blob": "c84dac5803d3da6cc646d65719f13640fccfb5d2",
+"url": "https://raw.githubusercontent.com/Degas01/bio-inspired_ornithopter/main/robin_source/models/updated_sim_files/Wing_Frame%20only.f3d"
+},
+{
+"id": "dev_019",
+"split": "development",
+"repository": "Demitryk/Voron2.4-Mods",
+"licence": "GPL-3.0",
+"path": "Skirt_Buttons/CAD/Skirts FR v2.f3d",
+"git_blob": "2c316d64562c460fcdfac0e0d55083b7596bd203",
+"url": "https://raw.githubusercontent.com/Demitryk/Voron2.4-Mods/main/Skirt_Buttons/CAD/Skirts%20FR%20v2.f3d"
+},
+{
+"id": "dev_020",
+"split": "development",
+"repository": "Demitryk/Voron2.4-Mods",
+"licence": "GPL-3.0",
+"path": "Z_Belt_Cover_&_Deck_Clamps/CAD/Z Belt Covers.f3d",
+"git_blob": "e2d9602869dd8ef0a8d4629ee201857fa433f1c7",
+"url": "https://raw.githubusercontent.com/Demitryk/Voron2.4-Mods/main/Z_Belt_Cover_%26_Deck_Clamps/CAD/Z%20Belt%20Covers.f3d"
+},
+{
+"id": "dev_021",
+"split": "development",
+"repository": "Demitryk/Voron2.4-Mods",
+"licence": "GPL-3.0",
+"path": "Z_Belt_Cover_&_Deck_Clamps/CAD/Half Clamp.f3d",
+"git_blob": "af9688465e8e46bde23f1e2b47e66dd3c470f57c",
+"url": "https://raw.githubusercontent.com/Demitryk/Voron2.4-Mods/main/Z_Belt_Cover_%26_Deck_Clamps/CAD/Half%20Clamp.f3d"
+},
+{
+"id": "dev_022",
+"split": "development",
+"repository": "Demitryk/Voron2.4-Mods",
+"licence": "GPL-3.0",
+"path": "Skirt_Buttons/CAD/Skirts FL v5.f3d",
+"git_blob": "b3c2293e08864e5f712d07b7383d49a6163563f3",
+"url": "https://raw.githubusercontent.com/Demitryk/Voron2.4-Mods/main/Skirt_Buttons/CAD/Skirts%20FL%20v5.f3d"
+},
+{
+"id": "held_023",
+"split": "held-out",
+"repository": "Jaans/Voron-Printer-Mods",
+"licence": "MIT",
+"path": "Bouncy-Mouse/CAD/cover-arrow-vertical v4.f3d",
+"git_blob": "694f8222d97cfe716940428d04e47f7eabe333af",
+"url": "https://raw.githubusercontent.com/Jaans/Voron-Printer-Mods/main/Bouncy-Mouse/CAD/cover-arrow-vertical%20v4.f3d"
+},
+{
+"id": "held_024",
+"split": "held-out",
+"repository": "Jaans/Voron-Printer-Mods",
+"licence": "MIT",
+"path": "Bouncy-Mouse/CAD/cover-flame v2.f3d",
+"git_blob": "3cd0de521a5ac7001f331ab5b38411be66119fe9",
+"url": "https://raw.githubusercontent.com/Jaans/Voron-Printer-Mods/main/Bouncy-Mouse/CAD/cover-flame%20v2.f3d"
+},
+{
+"id": "held_025",
+"split": "held-out",
+"repository": "Jaans/Voron-Printer-Mods",
+"licence": "MIT",
+"path": "Bouncy-Mouse/CAD/cover-empty v2.f3d",
+"git_blob": "8139751ee7bf64efe219aca2321a6961d676b580",
+"url": "https://raw.githubusercontent.com/Jaans/Voron-Printer-Mods/main/Bouncy-Mouse/CAD/cover-empty%20v2.f3d"
+},
+{
+"id": "held_026",
+"split": "held-out",
+"repository": "Jaans/Voron-Printer-Mods",
+"licence": "MIT",
+"path": "Bouncy-Mouse/CAD/cover-temp v2.f3d",
+"git_blob": "619f0b92458d329dc53290f390973ae282b65903",
+"url": "https://raw.githubusercontent.com/Jaans/Voron-Printer-Mods/main/Bouncy-Mouse/CAD/cover-temp%20v2.f3d"
+},
+{
+"id": "held_027",
+"split": "held-out",
+"repository": "JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360",
+"licence": "MIT",
+"path": "Exercises/Exercise3_ThorHammer/ThorHammer.f3d",
+"git_blob": "d4e146936ff14e2293f89fde505ec6d41695c378",
+"url": "https://raw.githubusercontent.com/JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360/main/Exercises/Exercise3_ThorHammer/ThorHammer.f3d"
+},
+{
+"id": "held_028",
+"split": "held-out",
+"repository": "JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360",
+"licence": "MIT",
+"path": "Exercises/Exercise15_WonderWomanTiara/WonderWomanTiara.f3d",
+"git_blob": "577587a7cd6ea95370495cba2b47732c397d5fde",
+"url": "https://raw.githubusercontent.com/JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360/main/Exercises/Exercise15_WonderWomanTiara/WonderWomanTiara.f3d"
+},
+{
+"id": "held_029",
+"split": "held-out",
+"repository": "JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360",
+"licence": "MIT",
+"path": "Exercises/Exercise13_sEMG_sensorCasing/sEMG_sensorCasing.f3d",
+"git_blob": "4a94b13903cce1d8f35147ac08acf09ee807aedd",
+"url": "https://raw.githubusercontent.com/JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360/main/Exercises/Exercise13_sEMG_sensorCasing/sEMG_sensorCasing.f3d"
+},
+{
+"id": "held_030",
+"split": "held-out",
+"repository": "JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360",
+"licence": "MIT",
+"path": "Exercises/Exercise16_RightLeg/RightLeg.f3d",
+"git_blob": "8fcbb3bffe02e49b1deb3f7c89dc4a7ed7af3198",
+"url": "https://raw.githubusercontent.com/JonathanCastilla/P4HBionics-Introduction-To-Parametric-Design-In-Fusion360/main/Exercises/Exercise16_RightLeg/RightLeg.f3d"
+},
+{
+"id": "dev_031",
+"split": "development",
+"repository": "JoshGinnett/Audio-Amplifier-and-Speaker-Design",
+"licence": "MIT",
+"path": "fusion360/Speaker Enclosure.f3d",
+"git_blob": "73e3a455de28871531def30851b2800d5ff06cfe",
+"url": "https://raw.githubusercontent.com/JoshGinnett/Audio-Amplifier-and-Speaker-Design/main/fusion360/Speaker%20Enclosure.f3d"
+},
+{
+"id": "dev_032",
+"split": "development",
+"repository": "Krakozuy/KiteboardHandleForWOO4",
+"licence": "CC-BY-4.0",
+"path": "KiteHandle_WOO.f3d",
+"git_blob": "fa3ab579ecdcecb22936a78d35bd17fe73ffb93a",
+"url": "https://raw.githubusercontent.com/Krakozuy/KiteboardHandleForWOO4/main/KiteHandle_WOO.f3d"
+},
+{
+"id": "held_033",
+"split": "held-out",
+"repository": "Lungrot-cpp/Clock7",
+"licence": "Apache-2.0",
+"path": "output/Clock7_Rebuilt_Review.f3d",
+"git_blob": "b4f9629d5d5e625972ce53349a6f2c39c20de04e",
+"url": "https://raw.githubusercontent.com/Lungrot-cpp/Clock7/main/output/Clock7_Rebuilt_Review.f3d"
+},
+{
+"id": "held_034",
+"split": "held-out",
+"repository": "Lungrot-cpp/Clock7",
+"licence": "Apache-2.0",
+"path": "output/Guide_Clearance_020/Clock7_Guides_020_Review.f3d",
+"git_blob": "382f79b1392ef72db8ce2ab7e2e08a6476ab0f1a",
+"url": "https://raw.githubusercontent.com/Lungrot-cpp/Clock7/main/output/Guide_Clearance_020/Clock7_Guides_020_Review.f3d"
+},
+{
+"id": "held_035",
+"split": "held-out",
+"repository": "Lungrot-cpp/Clock7",
+"licence": "Apache-2.0",
+"path": "fusion 360 files/single segment.f3d",
+"git_blob": "f766055d496955f196a25e4f9c117b5f5f671280",
+"url": "https://raw.githubusercontent.com/Lungrot-cpp/Clock7/main/fusion%20360%20files/single%20segment.f3d"
+},
+{
+"id": "held_036",
+"split": "held-out",
+"repository": "Lungrot-cpp/Clock7",
+"licence": "Apache-2.0",
+"path": "fusion 360 files/full clock.f3d",
+"git_blob": "c5db33e12c70c90c8b0bba1f598601cc5641acc1",
+"url": "https://raw.githubusercontent.com/Lungrot-cpp/Clock7/main/fusion%20360%20files/full%20clock.f3d"
+},
+{
+"id": "held_037",
+"split": "held-out",
+"repository": "MotorDynamicsLab/VoronQDPanelMod",
+"licence": "GPL-3.0",
+"path": "STLs/Side Bottom Mid Clip.f3d",
+"git_blob": "f084bda76187c9a45bbd0cc3048a6c42373db671",
+"url": "https://raw.githubusercontent.com/MotorDynamicsLab/VoronQDPanelMod/master/STLs/Side%20Bottom%20Mid%20Clip.f3d"
+},
+{
+"id": "held_038",
+"split": "held-out",
+"repository": "MotorDynamicsLab/VoronQDPanelMod",
+"licence": "GPL-3.0",
+"path": "STLs/Side Quick Latch.f3d",
+"git_blob": "3843929f81eab9e93054cc6b48f8677f4500f9b4",
+"url": "https://raw.githubusercontent.com/MotorDynamicsLab/VoronQDPanelMod/master/STLs/Side%20Quick%20Latch.f3d"
+},
+{
+"id": "held_039",
+"split": "held-out",
+"repository": "MotorDynamicsLab/VoronQDPanelMod",
+"licence": "GPL-3.0",
+"path": "STLs/QD Screw Hinge.f3d",
+"git_blob": "19b9d99b919d7dfc5602f9bc7c99c6e914b9dfc3",
+"url": "https://raw.githubusercontent.com/MotorDynamicsLab/VoronQDPanelMod/master/STLs/QD%20Screw%20Hinge.f3d"
+},
+{
+"id": "held_040",
+"split": "held-out",
+"repository": "MotorDynamicsLab/VoronQDPanelMod",
+"licence": "GPL-3.0",
+"path": "STLs/Rear Bottom Mid Clip.f3d",
+"git_blob": "34dd8fe47308d2dab1a4328a2a0e5871157074ed",
+"url": "https://raw.githubusercontent.com/MotorDynamicsLab/VoronQDPanelMod/master/STLs/Rear%20Bottom%20Mid%20Clip.f3d"
+},
+{
+"id": "held_041",
+"split": "held-out",
+"repository": "NielsN5/drone",
+"licence": "MIT",
+"path": "hardware/iterations/v2-box-arm/assembly.f3d",
+"git_blob": "756432cabf9cd17eb5461972187d8dda06e8bda2",
+"url": "https://raw.githubusercontent.com/NielsN5/drone/main/hardware/iterations/v2-box-arm/assembly.f3d"
+},
+{
+"id": "held_042",
+"split": "held-out",
+"repository": "NielsN5/drone",
+"licence": "MIT",
+"path": "hardware/iterations/v3.1-y-fork/assembly.f3d",
+"git_blob": "a1fb8dd13253fe7ee6d492c5c6ca1df40b9d8d6c",
+"url": "https://raw.githubusercontent.com/NielsN5/drone/main/hardware/iterations/v3.1-y-fork/assembly.f3d"
+},
+{
+"id": "held_043",
+"split": "held-out",
+"repository": "NielsN5/drone",
+"licence": "MIT",
+"path": "hardware/fusion/drone-assembly-v4.f3d",
+"git_blob": "066ab7c02aa6d53b202dbc4d99373bb53724227e",
+"url": "https://raw.githubusercontent.com/NielsN5/drone/main/hardware/fusion/drone-assembly-v4.f3d"
+},
+{
+"id": "held_044",
+"split": "held-out",
+"repository": "NielsN5/drone",
+"licence": "MIT",
+"path": "hardware/iterations/v1-original/assembly.f3d",
+"git_blob": "54602fd6775089f153e03a4d015ad967f3cb68c2",
+"url": "https://raw.githubusercontent.com/NielsN5/drone/main/hardware/iterations/v1-original/assembly.f3d"
+},
+{
+"id": "held_045",
+"split": "held-out",
+"repository": "OpenFeeder/mechanics",
+"licence": "CC-BY-SA-4.0",
+"path": "mech02/perch01/perch/cad/perch.f3d",
+"git_blob": "7276ab80e571b1a0ccee430781e1e53f9049197d",
+"url": "https://raw.githubusercontent.com/OpenFeeder/mechanics/master/mech02/perch01/perch/cad/perch.f3d"
+},
+{
+"id": "held_046",
+"split": "held-out",
+"repository": "OpenFeeder/mechanics",
+"licence": "CC-BY-SA-4.0",
+"path": "mech02/ir-reward/cad/IR_reward_case_03.f3d",
+"git_blob": "9e00a4a121ebe7e236bd9a0178f74f5b3106a585",
+"url": "https://raw.githubusercontent.com/OpenFeeder/mechanics/master/mech02/ir-reward/cad/IR_reward_case_03.f3d"
+},
+{
+"id": "held_047",
+"split": "held-out",
+"repository": "OpenFeeder/mechanics",
+"licence": "CC-BY-SA-4.0",
+"path": "mech02/perch01/antenna-enclosure/cad/antenna-enclosure.f3d",
+"git_blob": "baf8e27520d5fd4edc38316dcd400343d805172b",
+"url": "https://raw.githubusercontent.com/OpenFeeder/mechanics/master/mech02/perch01/antenna-enclosure/cad/antenna-enclosure.f3d"
+},
+{
+"id": "held_048",
+"split": "held-out",
+"repository": "OpenFeeder/mechanics",
+"licence": "CC-BY-SA-4.0",
+"path": "mech02/door01/cad/Door.f3d",
+"git_blob": "f4465eb2b9b751f88b81a0120ed688fa7038692c",
+"url": "https://raw.githubusercontent.com/OpenFeeder/mechanics/master/mech02/door01/cad/Door.f3d"
+},
+{
+"id": "held_049",
+"split": "held-out",
+"repository": "PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360",
+"licence": "MIT",
+"path": "Resources/Section 3 - Modeling for 3D Printing/Lesson 12 Box 1.f3d",
+"git_blob": "68e4401e047f9e16daee09948cf7d99a19158de4",
+"url": "https://raw.githubusercontent.com/PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360/main/Resources/Section%203%20-%20Modeling%20for%203D%20Printing/Lesson%2012%20Box%201.f3d"
+},
+{
+"id": "held_050",
+"split": "held-out",
+"repository": "PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360",
+"licence": "MIT",
+"path": "Resources/Section 3 - Modeling for 3D Printing/Lesson 10 Phone Charging station.f3d",
+"git_blob": "1da918b718bf8a959b929d8228ff7177de8da601",
+"url": "https://raw.githubusercontent.com/PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360/main/Resources/Section%203%20-%20Modeling%20for%203D%20Printing/Lesson%2010%20Phone%20Charging%20station.f3d"
+},
+{
+"id": "held_051",
+"split": "held-out",
+"repository": "PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360",
+"licence": "MIT",
+"path": "Resources/Section 2 - 3D Modeling Fundamentals/Lesson 7 Bench.f3d",
+"git_blob": "21503b837f7397b897f6cf0bf010e029af93cc09",
+"url": "https://raw.githubusercontent.com/PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360/main/Resources/Section%202%20-%203D%20Modeling%20Fundamentals/Lesson%207%20Bench.f3d"
+},
+{
+"id": "held_052",
+"split": "held-out",
+"repository": "PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360",
+"licence": "MIT",
+"path": "Resources/Section 2 - 3D Modeling Fundamentals/Lesson 4 octahedron.f3d",
+"git_blob": "4c0facf1e1c57d069ecc745ec58c5093751c62fd",
+"url": "https://raw.githubusercontent.com/PacktPublishing/3D-Modeling-for-3D-Printing-and-Laser-Cutting-on-Fusion-360/main/Resources/Section%202%20-%203D%20Modeling%20Fundamentals/Lesson%204%20octahedron.f3d"
+},
+{
+"id": "held_053",
+"split": "held-out",
+"repository": "Rincewind76/carvera_vise",
+"licence": "CC-BY-4.0",
+"path": "print/LP-Vise jaw inserts PETG.f3d",
+"git_blob": "6d8af56254aa7a62ef57b3ad56815cf71552eb70",
+"url": "https://raw.githubusercontent.com/Rincewind76/carvera_vise/main/print/LP-Vise%20jaw%20inserts%20PETG.f3d"
+},
+{
+"id": "held_054",
+"split": "held-out",
+"repository": "Rincewind76/carvera_vise",
+"licence": "CC-BY-4.0",
+"path": "CAD/LP-Vise Carvera Air - M5 grid.f3d",
+"git_blob": "00c0acf8243d7201eac1f0002fe0320856993210",
+"url": "https://raw.githubusercontent.com/Rincewind76/carvera_vise/main/CAD/LP-Vise%20Carvera%20Air%20-%20M5%20grid.f3d"
+},
+{
+"id": "held_055",
+"split": "held-out",
+"repository": "Roversa-Robotics/charging-station-3dp",
+"licence": "MIT",
+"path": "cad/roversa-3dp-charging-station.f3d",
+"git_blob": "4d07d3bc5d918f394a2486a8357672c609919a83",
+"url": "https://raw.githubusercontent.com/Roversa-Robotics/charging-station-3dp/main/cad/roversa-3dp-charging-station.f3d"
+},
+{
+"id": "held_056",
+"split": "held-out",
+"repository": "RustyWraith/statiTenz_regulator_nitropump",
+"licence": "CC-BY-4.0",
+"path": "CAD_files/projects/statiTenz_regulator_nitropump_head.f3d",
+"git_blob": "26d50f65bfd55464e5fcca2516f41cc989aa1614",
+"url": "https://raw.githubusercontent.com/RustyWraith/statiTenz_regulator_nitropump/main/CAD_files/projects/statiTenz_regulator_nitropump_head.f3d"
+},
+{
+"id": "held_057",
+"split": "held-out",
+"repository": "RustyWraith/statiTenz_regulator_nitropump",
+"licence": "CC-BY-4.0",
+"path": "CAD_files/projects/statiTenz_regulator_nitropump_pump.f3d",
+"git_blob": "0cf5ffecdaaad68824f2446f1fa582bd4bd51a09",
+"url": "https://raw.githubusercontent.com/RustyWraith/statiTenz_regulator_nitropump/main/CAD_files/projects/statiTenz_regulator_nitropump_pump.f3d"
+},
+{
+"id": "dev_058",
+"split": "development",
+"repository": "Saurabh-Mudgal/Fusion360_SugarCane-Machine",
+"licence": "MIT",
+"path": "Crusher Shaft .f3d",
+"git_blob": "592ea98dc9c3b949453ded36c79d80eadccf2d3c",
+"url": "https://raw.githubusercontent.com/Saurabh-Mudgal/Fusion360_SugarCane-Machine/master/Crusher%20Shaft%20.f3d"
+},
+{
+"id": "dev_059",
+"split": "development",
+"repository": "Shubhampoddar960/fusion360-Robotic_arm",
+"licence": "MIT",
+"path": "robotic_arm_wrist_joint.f3d",
+"git_blob": "fcfdde0a9d2c3e74d03e7c52a3011202aba2812b",
+"url": "https://raw.githubusercontent.com/Shubhampoddar960/fusion360-Robotic_arm/main/robotic_arm_wrist_joint.f3d"
+},
+{
+"id": "dev_060",
+"split": "development",
+"repository": "Shubhampoddar960/fusion360-Robotic_arm",
+"licence": "MIT",
+"path": "curved_connector_link.f3d",
+"git_blob": "012f8ff94ac26641ba5d1a8cc024df9398eebdf8",
+"url": "https://raw.githubusercontent.com/Shubhampoddar960/fusion360-Robotic_arm/main/curved_connector_link.f3d"
+},
+{
+"id": "dev_061",
+"split": "development",
+"repository": "Shubhampoddar960/fusion360-Robotic_arm",
+"licence": "MIT",
+"path": "mechanical_joint.f3d",
+"git_blob": "92975b1b01112506cbb978531cfa7d18598f028d",
+"url": "https://raw.githubusercontent.com/Shubhampoddar960/fusion360-Robotic_arm/main/mechanical_joint.f3d"
+},
+{
+"id": "dev_062",
+"split": "development",
+"repository": "Shubhampoddar960/fusion360-Robotic_arm",
+"licence": "MIT",
+"path": "robotic_arm_jaw_mount.f3d",
+"git_blob": "9f5a3250d03d3c2eb240739fd4dffc0148df060b",
+"url": "https://raw.githubusercontent.com/Shubhampoddar960/fusion360-Robotic_arm/main/robotic_arm_jaw_mount.f3d"
+},
+{
+"id": "held_063",
+"split": "held-out",
+"repository": "Twarner491/ParametricBottleCapGenerator",
+"licence": "MIT",
+"path": "CAD/Parametric Bottle Cap Generator.f3d",
+"git_blob": "3dcd77e5b21f4e59e5621c8a02a9416435563d3b",
+"url": "https://raw.githubusercontent.com/Twarner491/ParametricBottleCapGenerator/main/CAD/Parametric%20Bottle%20Cap%20Generator.f3d"
+},
+{
+"id": "held_064",
+"split": "held-out",
+"repository": "WilkoV/Fusion360_ExportIt",
+"licence": "MIT",
+"path": "tests/cases/08-TopLevelComponentsAsOneFile.f3d",
+"git_blob": "87995c6e885c4bcd72ebd963cdbb138b124ed3cc",
+"url": "https://raw.githubusercontent.com/WilkoV/Fusion360_ExportIt/main/tests/cases/08-TopLevelComponentsAsOneFile.f3d"
+},
+{
+"id": "held_065",
+"split": "held-out",
+"repository": "WilkoV/Fusion360_ExportIt",
+"licence": "MIT",
+"path": "tests/cases/01-Default.f3d",
+"git_blob": "0bb3d6a15a5df9f5c10496912bed5e447d1605c4",
+"url": "https://raw.githubusercontent.com/WilkoV/Fusion360_ExportIt/main/tests/cases/01-Default.f3d"
+},
+{
+"id": "held_066",
+"split": "held-out",
+"repository": "WilkoV/Fusion360_ExportIt",
+"licence": "MIT",
+"path": "tests/cases/03-Refinements.f3d",
+"git_blob": "e43a1fce1595d1f73fc2275a1b88cb51bfd3a1d0",
+"url": "https://raw.githubusercontent.com/WilkoV/Fusion360_ExportIt/main/tests/cases/03-Refinements.f3d"
+},
+{
+"id": "held_067",
+"split": "held-out",
+"repository": "a4bee/RPI-CM4-IO-board-3D-printed-case",
+"licence": "MIT",
+"path": "src/RPI CM4 IO Board case .f3d",
+"git_blob": "f95b907bc85999b22df86c076bc43d855e950e9c",
+"url": "https://raw.githubusercontent.com/a4bee/RPI-CM4-IO-board-3D-printed-case/main/src/RPI%20CM4%20IO%20Board%20case%20.f3d"
+},
+{
+"id": "held_068",
+"split": "held-out",
+"repository": "administrativetrick/Parametric_3D_Models_Alphabet",
+"licence": "Apache-2.0",
+"path": "fusion 360 files/Parametric K's v2.f3d",
+"git_blob": "d9786f8ad6159bdd3d654a609eab12118d854c0a",
+"url": "https://raw.githubusercontent.com/administrativetrick/Parametric_3D_Models_Alphabet/main/fusion%20360%20files/Parametric%20K%27s%20v2.f3d"
+},
+{
+"id": "held_069",
+"split": "held-out",
+"repository": "administrativetrick/Parametric_3D_Models_Alphabet",
+"licence": "Apache-2.0",
+"path": "fusion 360 files/Parametric L's v1.f3d",
+"git_blob": "ff097cd0a26c2873d9f7a65f472fd9c6d360987a",
+"url": "https://raw.githubusercontent.com/administrativetrick/Parametric_3D_Models_Alphabet/main/fusion%20360%20files/Parametric%20L%27s%20v1.f3d"
+},
+{
+"id": "held_070",
+"split": "held-out",
+"repository": "administrativetrick/Parametric_3D_Models_Alphabet",
+"licence": "Apache-2.0",
+"path": "fusion 360 files/Parametric A's v1.f3d",
+"git_blob": "220ca5293df81c6398c7d175fd96f799be6f105e",
+"url": "https://raw.githubusercontent.com/administrativetrick/Parametric_3D_Models_Alphabet/main/fusion%20360%20files/Parametric%20A%27s%20v1.f3d"
+},
+{
+"id": "held_071",
+"split": "held-out",
+"repository": "administrativetrick/Parametric_3D_Models_Alphabet",
+"licence": "Apache-2.0",
+"path": "fusion 360 files/Parametric I's v1.f3d",
+"git_blob": "2d1d4900686aa0ddad9be249a896c1b39c4c3420",
+"url": "https://raw.githubusercontent.com/administrativetrick/Parametric_3D_Models_Alphabet/main/fusion%20360%20files/Parametric%20I%27s%20v1.f3d"
+},
+{
+"id": "dev_072",
+"split": "development",
+"repository": "busraakgun24/Fusion360-Projects",
+"licence": "CC0-1.0",
+"path": "kol.f3d",
+"git_blob": "3cdcd1143e5f59bb675eda577e43bcaf0700b7b2",
+"url": "https://raw.githubusercontent.com/busraakgun24/Fusion360-Projects/main/kol.f3d"
+},
+{
+"id": "dev_073",
+"split": "development",
+"repository": "busraakgun24/Fusion360-Projects",
+"licence": "CC0-1.0",
+"path": "filitre.f3d",
+"git_blob": "1e2848ec4175dd6c0c0563506d762f64d33d325f",
+"url": "https://raw.githubusercontent.com/busraakgun24/Fusion360-Projects/main/filitre.f3d"
+},
+{
+"id": "dev_074",
+"split": "development",
+"repository": "busraakgun24/Fusion360-Projects",
+"licence": "CC0-1.0",
+"path": "suborusu.f3d",
+"git_blob": "29262b5f6e905885b9e41cc758c7e60769290131",
+"url": "https://raw.githubusercontent.com/busraakgun24/Fusion360-Projects/main/suborusu.f3d"
+},
+{
+"id": "dev_075",
+"split": "development",
+"repository": "busraakgun24/Fusion360-Projects",
+"licence": "CC0-1.0",
+"path": "kürecik.f3d",
+"git_blob": "19d6191a2c9671481b33f08f8388d8790404e206",
+"url": "https://raw.githubusercontent.com/busraakgun24/Fusion360-Projects/main/k%C3%BCrecik.f3d"
+},
+{
+"id": "dev_076",
+"split": "development",
+"repository": "danielzhang122/quadruped-robot",
+"licence": "MIT",
+"path": "cad/quadruped-v1-urdf-source.f3d",
+"git_blob": "5cbaa2f4de187b334dca7ad439566cd5da04ef37",
+"url": "https://raw.githubusercontent.com/danielzhang122/quadruped-robot/main/cad/quadruped-v1-urdf-source.f3d"
+},
+{
+"id": "held_077",
+"split": "held-out",
+"repository": "dcityorg/boxmaker-fusion",
+"licence": "MIT",
+"path": "docs/examples/microlink.f3d",
+"git_blob": "dca72f6b71245ca56a0dba0c491e3e7867b41d44",
+"url": "https://raw.githubusercontent.com/dcityorg/boxmaker-fusion/main/docs/examples/microlink.f3d"
+},
+{
+"id": "held_078",
+"split": "held-out",
+"repository": "dcityorg/boxmaker-fusion",
+"licence": "MIT",
+"path": "docs/examples/air-quality-monitor.f3d",
+"git_blob": "a4770aa9f8f0d56cc707f769f30ba53be70942df",
+"url": "https://raw.githubusercontent.com/dcityorg/boxmaker-fusion/main/docs/examples/air-quality-monitor.f3d"
+},
+{
+"id": "held_079",
+"split": "held-out",
+"repository": "dcityorg/boxmaker-fusion",
+"licence": "MIT",
+"path": "docs/examples/porthub.f3d",
+"git_blob": "2ca2f24efd9f60322fb2253eba02d759b04913d5",
+"url": "https://raw.githubusercontent.com/dcityorg/boxmaker-fusion/main/docs/examples/porthub.f3d"
+},
+{
+"id": "held_080",
+"split": "held-out",
+"repository": "deshaami/3DOF-SCARA-Robot-Fusion360",
+"licence": "MIT",
+"path": "SCARA 3DOF v4.f3d",
+"git_blob": "5b5dbc52419e8d7647e7fef4242293eb0410b151",
+"url": "https://raw.githubusercontent.com/deshaami/3DOF-SCARA-Robot-Fusion360/main/SCARA%203DOF%20v4.f3d"
+},
+{
+"id": "dev_081",
+"split": "development",
+"repository": "dheena2k2/fusion2urdf-ros2",
+"licence": "MIT",
+"path": "Example/Basic_Robot.f3d",
+"git_blob": "dd49b9993c1f6c58ca4bf1aea27ff515989920b0",
+"url": "https://raw.githubusercontent.com/dheena2k2/fusion2urdf-ros2/master/Example/Basic_Robot.f3d"
+},
+{
+"id": "held_082",
+"split": "held-out",
+"repository": "eamars/VoronPrinterMods",
+"licence": "GPL-3.0",
+"path": "ercf_frame_mount_adapter/ERCF_frame_side_mounting_adapter.f3d",
+"git_blob": "d7142fcc9076b6681a8b1f6f7cafbf68aa324fcb",
+"url": "https://raw.githubusercontent.com/eamars/VoronPrinterMods/main/ercf_frame_mount_adapter/ERCF_frame_side_mounting_adapter.f3d"
+},
+{
+"id": "held_083",
+"split": "held-out",
+"repository": "eamars/VoronPrinterMods",
+"licence": "GPL-3.0",
+"path": "rear_umbilical_improved/CAD/Rear_Umbilical_PG7.f3d",
+"git_blob": "848658b6e342a11a0e6f76e23d05ce67ba679a53",
+"url": "https://raw.githubusercontent.com/eamars/VoronPrinterMods/main/rear_umbilical_improved/CAD/Rear_Umbilical_PG7.f3d"
+},
+{
+"id": "held_084",
+"split": "held-out",
+"repository": "eamars/VoronPrinterMods",
+"licence": "GPL-3.0",
+"path": "ercf_frame_mount_adapter/ERCF_frame_top_mounting_adapter.f3d",
+"git_blob": "8a91ee7b33d33bdd6a26c647fb7fe9b65bfe3bb6",
+"url": "https://raw.githubusercontent.com/eamars/VoronPrinterMods/main/ercf_frame_mount_adapter/ERCF_frame_top_mounting_adapter.f3d"
+},
+{
+"id": "held_085",
+"split": "held-out",
+"repository": "eamars/VoronPrinterMods",
+"licence": "GPL-3.0",
+"path": "rear_umbilical_improved/CAD/Rear_Umbilical.f3d",
+"git_blob": "808d6073e4297e8f1b664449218116d4ab27d4a2",
+"url": "https://raw.githubusercontent.com/eamars/VoronPrinterMods/main/rear_umbilical_improved/CAD/Rear_Umbilical.f3d"
+},
+{
+"id": "dev_086",
+"split": "development",
+"repository": "forgevolt/LittleChristmasTree",
+"licence": "MIT",
+"path": "mechanics/cad/LittleChristmasTree.f3d",
+"git_blob": "db765b2d597de79270bef717baf6dce188570007",
+"url": "https://raw.githubusercontent.com/forgevolt/LittleChristmasTree/main/mechanics/cad/LittleChristmasTree.f3d"
+},
+{
+"id": "dev_087",
+"split": "development",
+"repository": "homebrew-pinball/fusion360-models",
+"licence": "MIT",
+"path": "flippers/WPC Flipper Assembly Left A-15205-L-2.f3d",
+"git_blob": "b3cc5fb1f0fa737ecf902c5273563ff8705c3e9e",
+"url": "https://raw.githubusercontent.com/homebrew-pinball/fusion360-models/master/flippers/WPC%20Flipper%20Assembly%20Left%20A-15205-L-2.f3d"
+},
+{
+"id": "dev_088",
+"split": "development",
+"repository": "homebrew-pinball/fusion360-models",
+"licence": "MIT",
+"path": "rails and guides/DE Sega Stern Right Inlane Guide 550-5043-01.f3d",
+"git_blob": "b1dc1f16d7acda1e9cabb4b2f2fada7e06b1a3c1",
+"url": "https://raw.githubusercontent.com/homebrew-pinball/fusion360-models/master/rails%20and%20guides/DE%20Sega%20Stern%20Right%20Inlane%20Guide%20550-5043-01.f3d"
+},
+{
+"id": "dev_089",
+"split": "development",
+"repository": "homebrew-pinball/fusion360-models",
+"licence": "MIT",
+"path": "lights/Fast Light Board.f3d",
+"git_blob": "357677a4bc4087c8fd74df920252813cc3f6b9bd",
+"url": "https://raw.githubusercontent.com/homebrew-pinball/fusion360-models/master/lights/Fast%20Light%20Board.f3d"
+},
+{
+"id": "dev_090",
+"split": "development",
+"repository": "homebrew-pinball/fusion360-models",
+"licence": "MIT",
+"path": "assemblies/A-21022 Shooter Lane Kicker Assembly.f3d",
+"git_blob": "dc910a8c5308dcace6d741e46c84a74c3d613b16",
+"url": "https://raw.githubusercontent.com/homebrew-pinball/fusion360-models/master/assemblies/A-21022%20Shooter%20Lane%20Kicker%20Assembly.f3d"
+},
+{
+"id": "dev_091",
+"split": "development",
+"repository": "ilyushkin/auto_dimmer",
+"licence": "GPL-3.0",
+"path": "case/nymane_autodimmer.f3d",
+"git_blob": "948ea25d7a85056c85fcd1c3c981644a8d818aa0",
+"url": "https://raw.githubusercontent.com/ilyushkin/auto_dimmer/main/case/nymane_autodimmer.f3d"
+},
+{
+"id": "dev_092",
+"split": "development",
+"repository": "itsebuka/3-DOF-Robotic-Arm",
+"licence": "MIT",
+"path": "robotic arm shoulder_BASE.f3d",
+"git_blob": "721fae701c4108ee47b7a16bd2c7f60dc018d585",
+"url": "https://raw.githubusercontent.com/itsebuka/3-DOF-Robotic-Arm/main/robotic%20arm%20shoulder_BASE.f3d"
+},
+{
+"id": "dev_093",
+"split": "development",
+"repository": "itsebuka/3-DOF-Robotic-Arm",
+"licence": "MIT",
+"path": "arm.f3d",
+"git_blob": "4510d1ef6f87cf72f6699d700925d50ca2bdee0c",
+"url": "https://raw.githubusercontent.com/itsebuka/3-DOF-Robotic-Arm/main/arm.f3d"
+},
+{
+"id": "dev_094",
+"split": "development",
+"repository": "itsebuka/3-DOF-Robotic-Arm",
+"licence": "MIT",
+"path": "END CARRIER COVER.f3d",
+"git_blob": "b696d2a63f9611f9a962108c999d3d3bd0a72fa9",
+"url": "https://raw.githubusercontent.com/itsebuka/3-DOF-Robotic-Arm/main/END%20CARRIER%20COVER.f3d"
+},
+{
+"id": "dev_095",
+"split": "development",
+"repository": "itsebuka/3-DOF-Robotic-Arm",
+"licence": "MIT",
+"path": "end effector.f3d",
+"git_blob": "467a7743a9d7f9dae8665e04f142f85ee9508807",
+"url": "https://raw.githubusercontent.com/itsebuka/3-DOF-Robotic-Arm/main/end%20effector.f3d"
+},
+{
+"id": "held_096",
+"split": "held-out",
+"repository": "j105rob/Fusion360Automation",
+"licence": "MIT",
+"path": "exports/MOD-GRID Prybar Holder.f3d",
+"git_blob": "c3b1b71318acb08966b8969561b72fe1e518ae07",
+"url": "https://raw.githubusercontent.com/j105rob/Fusion360Automation/main/exports/MOD-GRID%20Prybar%20Holder.f3d"
+},
+{
+"id": "held_097",
+"split": "held-out",
+"repository": "j105rob/Fusion360Automation",
+"licence": "MIT",
+"path": "exports/MOD-GRID Pen Clip 9.84.f3d",
+"git_blob": "a3dd31e57df29e11637d60b6f558f8d1938c22c8",
+"url": "https://raw.githubusercontent.com/j105rob/Fusion360Automation/main/exports/MOD-GRID%20Pen%20Clip%209.84.f3d"
+},
+{
+"id": "held_098",
+"split": "held-out",
+"repository": "j105rob/Fusion360Automation",
+"licence": "MIT",
+"path": "exports/MOD-GRID Olight iMini 2 Holder.f3d",
+"git_blob": "e54519cc4cf33c0b57010c2a93edd1acb8fe5463",
+"url": "https://raw.githubusercontent.com/j105rob/Fusion360Automation/main/exports/MOD-GRID%20Olight%20iMini%202%20Holder.f3d"
+},
+{
+"id": "held_099",
+"split": "held-out",
+"repository": "j105rob/Fusion360Automation",
+"licence": "MIT",
+"path": "exports/MOD-GRID Zippo Clip.f3d",
+"git_blob": "45a17c3ef2f87ab0ab136601fbe72a6ee1110366",
+"url": "https://raw.githubusercontent.com/j105rob/Fusion360Automation/main/exports/MOD-GRID%20Zippo%20Clip.f3d"
+},
+{
+"id": "held_100",
+"split": "held-out",
+"repository": "jim-thompson/m404",
+"licence": "GPL-3.0",
+"path": "3d/fusion/Project M404 v11.f3d",
+"git_blob": "c4346b82dedab90cb1f80e2965e184f563801ddf",
+"url": "https://raw.githubusercontent.com/jim-thompson/m404/master/3d/fusion/Project%20M404%20v11.f3d"
+},
+{
+"id": "held_101",
+"split": "held-out",
+"repository": "k-sheridan/small-part-storage-box",
+"licence": "MIT",
+"path": "fusion360/small_part_storage_box.f3d",
+"git_blob": "b8cd154c8f2c7fe38c2fde46b64741766f4768cd",
+"url": "https://raw.githubusercontent.com/k-sheridan/small-part-storage-box/main/fusion360/small_part_storage_box.f3d"
+},
+{
+"id": "held_102",
+"split": "held-out",
+"repository": "mekyd/kkClave",
+"licence": "GPL-3.0",
+"path": "fusion/kkClave_Power_Panel v7.f3d",
+"git_blob": "10d4d7f9d837bb43d878af0b4185e93976e391cb",
+"url": "https://raw.githubusercontent.com/mekyd/kkClave/master/fusion/kkClave_Power_Panel%20v7.f3d"
+},
+{
+"id": "held_103",
+"split": "held-out",
+"repository": "mekyd/kkClave",
+"licence": "GPL-3.0",
+"path": "fusion/kkClave_Logic_Enclosure.f3d",
+"git_blob": "0d114266e685a889ae16c8f896cdfbcff12afd73",
+"url": "https://raw.githubusercontent.com/mekyd/kkClave/master/fusion/kkClave_Logic_Enclosure.f3d"
+},
+{
+"id": "held_104",
+"split": "held-out",
+"repository": "mekyd/kkClave",
+"licence": "GPL-3.0",
+"path": "fusion/kkClave_Front_Panel v1.f3d",
+"git_blob": "fb30fb3869b22bd6920c3c2d29db588eb67e3c53",
+"url": "https://raw.githubusercontent.com/mekyd/kkClave/master/fusion/kkClave_Front_Panel%20v1.f3d"
+},
+{
+"id": "dev_105",
+"split": "development",
+"repository": "mmone/printable-things",
+"licence": "GPL-3.0",
+"path": "dji-crystalsky-bracket/fusion360/crystalsky-bracket.f3d",
+"git_blob": "b6af73b69ad9e3b3aaa32b454fb0443387265119",
+"url": "https://raw.githubusercontent.com/mmone/printable-things/master/dji-crystalsky-bracket/fusion360/crystalsky-bracket.f3d"
+},
+{
+"id": "held_106",
+"split": "held-out",
+"repository": "newtonjeri/fusion2urdf-master",
+"licence": "MIT",
+"path": "Example/test_color.f3d",
+"git_blob": "975af6e372f9ac51cb14ac62ed18d800435ab387",
+"url": "https://raw.githubusercontent.com/newtonjeri/fusion2urdf-master/main/Example/test_color.f3d"
+},
+{
+"id": "held_107",
+"split": "held-out",
+"repository": "newtonjeri/fusion2urdf-master",
+"licence": "MIT",
+"path": "Example/test_nested_components.f3d",
+"git_blob": "9134002c50c2379efb5ebd6e1cc09bfad6f52a2c",
+"url": "https://raw.githubusercontent.com/newtonjeri/fusion2urdf-master/main/Example/test_nested_components.f3d"
+},
+{
+"id": "dev_108",
+"split": "development",
+"repository": "nick0451/fusion-360-parametric-battery-case-generator",
+"licence": "CC0-1.0",
+"path": "Parametric Battery Case v2.f3d",
+"git_blob": "28657a70b54592df174b6dfcdba786d0eaf32d52",
+"url": "https://raw.githubusercontent.com/nick0451/fusion-360-parametric-battery-case-generator/main/Parametric%20Battery%20Case%20v2.f3d"
+},
+{
+"id": "held_109",
+"split": "held-out",
+"repository": "nruizneiman/IRis",
+"licence": "GPL-3.0",
+"path": "case/IRis Mando v2.f3d",
+"git_blob": "d7e5e8fb4e16880b25cfc666cddafad045e99475",
+"url": "https://raw.githubusercontent.com/nruizneiman/IRis/main/case/IRis%20Mando%20v2.f3d"
+},
+{
+"id": "dev_110",
+"split": "development",
+"repository": "pila81/Trident_Mods",
+"licence": "GPL-3.0",
+"path": "Blind_Joint_Corner_Plug/CAD/Blind_Joint_Corner_Plug.f3d",
+"git_blob": "9aec2ec2d4e0aea291cabd121ee1f5f8f8f63938",
+"url": "https://raw.githubusercontent.com/pila81/Trident_Mods/main/Blind_Joint_Corner_Plug/CAD/Blind_Joint_Corner_Plug.f3d"
+},
+{
+"id": "dev_111",
+"split": "development",
+"repository": "pila81/Trident_Mods",
+"licence": "GPL-3.0",
+"path": "DIN_Rail_ZIP_Mount/CAD/DIN_Rail_ZIP_Mount.f3d",
+"git_blob": "22387d1ea0c721556195ff73ae50b63dd3a3772a",
+"url": "https://raw.githubusercontent.com/pila81/Trident_Mods/main/DIN_Rail_ZIP_Mount/CAD/DIN_Rail_ZIP_Mount.f3d"
+},
+{
+"id": "dev_112",
+"split": "development",
+"repository": "pila81/Trident_Mods",
+"licence": "GPL-3.0",
+"path": "Idlers_Tensioners_Aligned/CAD/Idlers_Tensioners_Aligned.f3d",
+"git_blob": "bb0b1660e7de6b60635cb29b384d19aef5eed8e5",
+"url": "https://raw.githubusercontent.com/pila81/Trident_Mods/main/Idlers_Tensioners_Aligned/CAD/Idlers_Tensioners_Aligned.f3d"
+},
+{
+"id": "dev_113",
+"split": "development",
+"repository": "pila81/Trident_Mods",
+"licence": "GPL-3.0",
+"path": "Exhaust_HEPA_Filter_Small/CAD/Exhaust_HEPA_Filter_Small.f3d",
+"git_blob": "49d8b119a87a291454b9215d370eb52bc3912924",
+"url": "https://raw.githubusercontent.com/pila81/Trident_Mods/main/Exhaust_HEPA_Filter_Small/CAD/Exhaust_HEPA_Filter_Small.f3d"
+},
+{
+"id": "dev_114",
+"split": "development",
+"repository": "rhammell/pybadge-case",
+"licence": "GPL-3.0",
+"path": "cad/PyBadge_Case.f3d",
+"git_blob": "ee821826d86603fb753a2e6a180c0bc106896e63",
+"url": "https://raw.githubusercontent.com/rhammell/pybadge-case/main/cad/PyBadge_Case.f3d"
+},
+{
+"id": "held_115",
+"split": "held-out",
+"repository": "rrainey/DSKY-digital-indicator-replica",
+"licence": "CC-BY-SA-4.0",
+"path": "hardware/LED-light-guide.f3d",
+"git_blob": "ffd6f33c8e44fb2ffabd0cc56cacfb3460ddd8d4",
+"url": "https://raw.githubusercontent.com/rrainey/DSKY-digital-indicator-replica/master/hardware/LED-light-guide.f3d"
+},
+{
+"id": "held_116",
+"split": "held-out",
+"repository": "runtimerobotics/fusion360-urdf-ros2",
+"licence": "MIT",
+"path": "demos/rosbot/rosbot.f3d",
+"git_blob": "2008e1dfc6cd197ed12fcc268ded6dde5b3554d5",
+"url": "https://raw.githubusercontent.com/runtimerobotics/fusion360-urdf-ros2/main/demos/rosbot/rosbot.f3d"
+},
+{
+"id": "dev_117",
+"split": "development",
+"repository": "shivam5594/Vrikxa-3D-model-Nanoleaf-Rhythm",
+"licence": "GPL-3.0",
+"path": "Vriksha (Nanoleaf).f3d",
+"git_blob": "bf4402ccbac3153abeab577cbb064446054b0e9c",
+"url": "https://raw.githubusercontent.com/shivam5594/Vrikxa-3D-model-Nanoleaf-Rhythm/master/Vriksha%20%28Nanoleaf%29.f3d"
+},
+{
+"id": "held_118",
+"split": "held-out",
+"repository": "smtbhd32/slam_bot_with_fusion360",
+"licence": "GPL-3.0",
+"path": "myrobot 3d files/myrobot v2.f3d",
+"git_blob": "900f2133dabe275f9efc0c7939254cb1e57f8909",
+"url": "https://raw.githubusercontent.com/smtbhd32/slam_bot_with_fusion360/main/myrobot%203d%20files/myrobot%20v2.f3d"
+},
+{
+"id": "held_119",
+"split": "held-out",
+"repository": "sparkfun/SIK_Case_Inserts",
+"licence": "CC-BY-SA-4.0",
+"path": "SIK_inserts v12.f3d",
+"git_blob": "430ca408240da4e5ab296e9de950d27beea42399",
+"url": "https://raw.githubusercontent.com/sparkfun/SIK_Case_Inserts/master/SIK_inserts%20v12.f3d"
+},
+{
+"id": "held_120",
+"split": "held-out",
+"repository": "svenpetersen1965/openC64case",
+"licence": "GPL-3.0",
+"path": "rev. 0/Fusion 360/openC64case v22.f3d",
+"git_blob": "c156d777210d20e980405ad8ad297fd2d4532af2",
+"url": "https://raw.githubusercontent.com/svenpetersen1965/openC64case/master/rev.%200/Fusion%20360/openC64case%20v22.f3d"
+},
+{
+"id": "dev_121",
+"split": "development",
+"repository": "tadakado/ch552-dongle",
+"licence": "MIT",
+"path": "case/CH552_dongle.f3d",
+"git_blob": "deb29dd17c7d603dbc461c1ac983425e29be2e14",
+"url": "https://raw.githubusercontent.com/tadakado/ch552-dongle/main/case/CH552_dongle.f3d"
+},
+{
+"id": "held_122",
+"split": "held-out",
+"repository": "tomas7470/tesladash",
+"licence": "MIT",
+"path": "3D models/TouchScreenHalter v1.f3d",
+"git_blob": "d6a9df82b89ace07cb9e2096629d142a86909858",
+"url": "https://raw.githubusercontent.com/tomas7470/tesladash/main/3D%20models/TouchScreenHalter%20v1.f3d"
+},
+{
+"id": "held_123",
+"split": "held-out",
+"repository": "tomas7470/tesladash",
+"licence": "MIT",
+"path": "3D models/Tesla_Holder_Dash v54.f3d",
+"git_blob": "59776ca1e1e1c19ee292046909e31cd4192fd363",
+"url": "https://raw.githubusercontent.com/tomas7470/tesladash/main/3D%20models/Tesla_Holder_Dash%20v54.f3d"
+},
+{
+"id": "held_124",
+"split": "held-out",
+"repository": "tomas7470/tesladash",
+"licence": "MIT",
+"path": "3D models/TouchPad_Cover v9.f3d",
+"git_blob": "621ebe7dd01fbe4e1187628b68c9f90d70c5859a",
+"url": "https://raw.githubusercontent.com/tomas7470/tesladash/main/3D%20models/TouchPad_Cover%20v9.f3d"
+},
+{
+"id": "dev_125",
+"split": "development",
+"repository": "ulikoehler/JST-3D",
+"licence": "CC0-1.0",
+"path": "models/VH/B6P-VH/B6P-VH.f3d",
+"git_blob": "fbf62b44ca67b954e62e073dc2c2795da6b4dc0d",
+"url": "https://raw.githubusercontent.com/ulikoehler/JST-3D/master/models/VH/B6P-VH/B6P-VH.f3d"
+},
+{
+"id": "dev_126",
+"split": "development",
+"repository": "ulikoehler/JST-3D",
+"licence": "CC0-1.0",
+"path": "models/VH/B4P-VH/B4P-VH.f3d",
+"git_blob": "f83df7a7ffa5ab2dcf36223551260e34eb3f6d62",
+"url": "https://raw.githubusercontent.com/ulikoehler/JST-3D/master/models/VH/B4P-VH/B4P-VH.f3d"
+},
+{
+"id": "dev_127",
+"split": "development",
+"repository": "ulikoehler/JST-3D",
+"licence": "CC0-1.0",
+"path": "models/VH/B3PS-VH/B3PS-VH.f3d",
+"git_blob": "28aa2e9cbb695e5e9294cbb9e1914a127fbce743",
+"url": "https://raw.githubusercontent.com/ulikoehler/JST-3D/master/models/VH/B3PS-VH/B3PS-VH.f3d"
+},
+{
+"id": "dev_128",
+"split": "development",
+"repository": "ulikoehler/JST-3D",
+"licence": "CC0-1.0",
+"path": "models/VH/B10P-VH/B10P-VH.f3d",
+"git_blob": "990fe2e82e286e58b18dd5af29a523dd510458b1",
+"url": "https://raw.githubusercontent.com/ulikoehler/JST-3D/master/models/VH/B10P-VH/B10P-VH.f3d"
+},
+{
+"id": "dev_129",
+"split": "development",
+"repository": "vladiclick/emo-desk-robot",
+"licence": "MIT",
+"path": "emo-complete/Original-user-backup.f3d",
+"git_blob": "538cb26b533643fb1dbdc2368e046fbe7fd336cd",
+"url": "https://raw.githubusercontent.com/vladiclick/emo-desk-robot/main/emo-complete/Original-user-backup.f3d"
+},
+{
+"id": "dev_130",
+"split": "development",
+"repository": "vladiclick/emo-desk-robot",
+"licence": "MIT",
+"path": "variants/4-servo/Emo-4servo.f3d",
+"git_blob": "d7dd6b55e10e731b33bcd7ec8cf9a4a56faab3e4",
+"url": "https://raw.githubusercontent.com/vladiclick/emo-desk-robot/main/variants/4-servo/Emo-4servo.f3d"
+},
+{
+"id": "dev_131",
+"split": "development",
+"repository": "vladiclick/emo-desk-robot",
+"licence": "MIT",
+"path": "variants/direct-drive/Emo-DirectDrive.f3d",
+"git_blob": "8f41a398d2c2097448ecabe6120a2f0cef7bf198",
+"url": "https://raw.githubusercontent.com/vladiclick/emo-desk-robot/main/variants/direct-drive/Emo-DirectDrive.f3d"
+},
+{
+"id": "dev_132",
+"split": "development",
+"repository": "vladiclick/emo-desk-robot",
+"licence": "MIT",
+"path": "variants/head-drive/Emo-HeadDrive.f3d",
+"git_blob": "f9ea7005ebec0272ca7e5941d9fd054335cb0571",
+"url": "https://raw.githubusercontent.com/vladiclick/emo-desk-robot/main/variants/head-drive/Emo-HeadDrive.f3d"
+},
+{
+"id": "held_133",
+"split": "held-out",
+"repository": "vladiclick/greenarm-robot-arm",
+"licence": "MIT",
+"path": "CleanArm-01/CleanArm-01.f3d",
+"git_blob": "f9db8208b5eb398d24786f9758cb836795ed503c",
+"url": "https://raw.githubusercontent.com/vladiclick/greenarm-robot-arm/main/CleanArm-01/CleanArm-01.f3d"
+},
+{
+"id": "held_134",
+"split": "held-out",
+"repository": "zruncho3d/double-dragon",
+"licence": "GPL-3.0",
+"path": "CAD/Dragon_Bed_240.f3d",
+"git_blob": "0f110685c4b7a228bc24858338b9d113dd654213",
+"url": "https://raw.githubusercontent.com/zruncho3d/double-dragon/main/CAD/Dragon_Bed_240.f3d"
+},
+{
+"id": "held_135",
+"split": "held-out",
+"repository": "zruncho3d/double-dragon",
+"licence": "GPL-3.0",
+"path": "CAD/Dragon_Bed_200.f3d",
+"git_blob": "48de5e24473bb7368049ebf9db1668025b6db4c2",
+"url": "https://raw.githubusercontent.com/zruncho3d/double-dragon/main/CAD/Dragon_Bed_200.f3d"
+},
+{
+"id": "dev_136",
+"split": "development",
+"repository": "FallFlow/OpenArmMini",
+"licence": "Apache-2.0",
+"path": "SolidWorks/J4.SLDPRT",
+"git_blob": "c191b5d9062b1927a199331fb9895978fd64cde3",
+"url": "https://raw.githubusercontent.com/FallFlow/OpenArmMini/main/SolidWorks/J4.SLDPRT"
+},
+{
+"id": "dev_137",
+"split": "development",
+"repository": "FallFlow/OpenArmMini",
+"licence": "Apache-2.0",
+"path": "SolidWorks/J Handle.SLDPRT",
+"git_blob": "93c07588620921f369cc1cecf07f9f03cbd6e58f",
+"url": "https://raw.githubusercontent.com/FallFlow/OpenArmMini/main/SolidWorks/J%20Handle.SLDPRT"
+},
+{
+"id": "dev_138",
+"split": "development",
+"repository": "FallFlow/OpenArmMini",
+"licence": "Apache-2.0",
+"path": "SolidWorks/J6.SLDPRT",
+"git_blob": "2f7f32a5094a3790648af5a7daeb069b31ad1b4e",
+"url": "https://raw.githubusercontent.com/FallFlow/OpenArmMini/main/SolidWorks/J6.SLDPRT"
+},
+{
+"id": "dev_139",
+"split": "development",
+"repository": "FallFlow/OpenArmMini",
+"licence": "Apache-2.0",
+"path": "SolidWorks/MirrorJ7_holder.SLDPRT",
+"git_blob": "3e8654d0e8fc14dac0505fa06badbd1c4c1539df",
+"url": "https://raw.githubusercontent.com/FallFlow/OpenArmMini/main/SolidWorks/MirrorJ7_holder.SLDPRT"
+},
+{
+"id": "dev_140",
+"split": "development",
+"repository": "FallFlow/OpenArmMini",
+"licence": "Apache-2.0",
+"path": "SolidWorks/J2.SLDPRT",
+"git_blob": "7f0f44cabd7973544ac1e6a8f9168b8e2eb56401",
+"url": "https://raw.githubusercontent.com/FallFlow/OpenArmMini/main/SolidWorks/J2.SLDPRT"
+},
+{
+"id": "held_141",
+"split": "held-out",
+"repository": "Glutenberg/swtoolkit",
+"licence": "MIT",
+"path": "tests/test_cad/test_native_part.SLDPRT",
+"git_blob": "8171c34001725a9d15b9c847ff0042ed06c877eb",
+"url": "https://raw.githubusercontent.com/Glutenberg/swtoolkit/master/tests/test_cad/test_native_part.SLDPRT"
+},
+{
+"id": "held_142",
+"split": "held-out",
+"repository": "Glutenberg/swtoolkit",
+"licence": "MIT",
+"path": "tests/test_cad/test_asm/T6-602S/_T6-602S_CABLE_1_2.SLDPRT",
+"git_blob": "6c3d4c50d9d0ec62a521215c3e44820d84f4a12f",
+"url": "https://raw.githubusercontent.com/Glutenberg/swtoolkit/master/tests/test_cad/test_asm/T6-602S/_T6-602S_CABLE_1_2.SLDPRT"
+},
+{
+"id": "held_143",
+"split": "held-out",
+"repository": "Glutenberg/swtoolkit",
+"licence": "MIT",
+"path": "tests/test_cad/test_asm/TEST-BBB-AC.SLDPRT",
+"git_blob": "43ae10d533437ee6244c90607a33a9d1c185f355",
+"url": "https://raw.githubusercontent.com/Glutenberg/swtoolkit/master/tests/test_cad/test_asm/TEST-BBB-AC.SLDPRT"
+},
+{
+"id": "held_144",
+"split": "held-out",
+"repository": "Glutenberg/swtoolkit",
+"licence": "MIT",
+"path": "tests/test_cad/test_asm/T6-602S/_T6-602SWS.SLDPRT",
+"git_blob": "b31bbae57d2af877f6c214637f0e35531a6d4478",
+"url": "https://raw.githubusercontent.com/Glutenberg/swtoolkit/master/tests/test_cad/test_asm/T6-602S/_T6-602SWS.SLDPRT"
+},
+{
+"id": "held_145",
+"split": "held-out",
+"repository": "Glutenberg/swtoolkit",
+"licence": "MIT",
+"path": "tests/test_cad/test_asm/T6-602S/_T6-602S_ARM1_1_2.SLDPRT",
+"git_blob": "33ff23befa6c611f5a59149eb56b2bcc10613420",
+"url": "https://raw.githubusercontent.com/Glutenberg/swtoolkit/master/tests/test_cad/test_asm/T6-602S/_T6-602S_ARM1_1_2.SLDPRT"
+},
+{
+"id": "held_146",
+"split": "held-out",
+"repository": "Gursimran-singh-bajwa/SolidWorks-CPU-design",
+"licence": "Apache-2.0",
+"path": "backside.SLDPRT",
+"git_blob": "5d394d49cd3b00b6b91115d7f8ec9103b9bae211",
+"url": "https://raw.githubusercontent.com/Gursimran-singh-bajwa/SolidWorks-CPU-design/main/backside.SLDPRT"
+},
+{
+"id": "held_147",
+"split": "held-out",
+"repository": "Gursimran-singh-bajwa/SolidWorks-CPU-design",
+"licence": "Apache-2.0",
+"path": "Top_panel.SLDPRT",
+"git_blob": "d386ae19b24a329b81235e4cb617ac54d706e4a7",
+"url": "https://raw.githubusercontent.com/Gursimran-singh-bajwa/SolidWorks-CPU-design/main/Top_panel.SLDPRT"
+},
+{
+"id": "held_148",
+"split": "held-out",
+"repository": "Gursimran-singh-bajwa/SolidWorks-CPU-design",
+"licence": "Apache-2.0",
+"path": "Part2.SLDPRT",
+"git_blob": "8fb699bf3ce6e48d804b616707d58785ec3202e7",
+"url": "https://raw.githubusercontent.com/Gursimran-singh-bajwa/SolidWorks-CPU-design/main/Part2.SLDPRT"
+},
+{
+"id": "held_149",
+"split": "held-out",
+"repository": "Gursimran-singh-bajwa/SolidWorks-CPU-design",
+"licence": "Apache-2.0",
+"path": "Right_panel.SLDPRT",
+"git_blob": "faa223307a5fe963f37f605f7b0a846fc8366354",
+"url": "https://raw.githubusercontent.com/Gursimran-singh-bajwa/SolidWorks-CPU-design/main/Right_panel.SLDPRT"
+},
+{
+"id": "held_150",
+"split": "held-out",
+"repository": "Gursimran-singh-bajwa/SolidWorks-CPU-design",
+"licence": "Apache-2.0",
+"path": "Front_panel.SLDPRT",
+"git_blob": "6474148a72d091e10cd4a9577b733ad9790604db",
+"url": "https://raw.githubusercontent.com/Gursimran-singh-bajwa/SolidWorks-CPU-design/main/Front_panel.SLDPRT"
+},
+{
+"id": "dev_151",
+"split": "development",
+"repository": "Hecatron-Cad/Cad.Solidworks.Parts",
+"licence": "MIT",
+"path": "Parts-GBD/Bolts/Hex Screw M3 Socket Head ISO 4762 8mm.sldprt",
+"git_blob": "a9324ef62cfd7080c8188a7ef499b44ec87a2581",
+"url": "https://raw.githubusercontent.com/Hecatron-Cad/Cad.Solidworks.Parts/master/Parts-GBD/Bolts/Hex%20Screw%20M3%20Socket%20Head%20ISO%204762%208mm.sldprt"
+},
+{
+"id": "dev_152",
+"split": "development",
+"repository": "Hecatron-Cad/Cad.Solidworks.Parts",
+"licence": "MIT",
+"path": "Parts-GBD/Stepper Motor NEMA17/Stepper Motor NEMA17 Shaft.SLDPRT",
+"git_blob": "709b72fe5b13ceca9e5a4b01986d82e9fde73f16",
+"url": "https://raw.githubusercontent.com/Hecatron-Cad/Cad.Solidworks.Parts/master/Parts-GBD/Stepper%20Motor%20NEMA17/Stepper%20Motor%20NEMA17%20Shaft.SLDPRT"
+},
+{
+"id": "dev_153",
+"split": "development",
+"repository": "Hecatron-Cad/Cad.Solidworks.Parts",
+"licence": "MIT",
+"path": "Parts-OpenBuilds/Nuts/T-Nut-M5-Slidein/T-Nut-M5-Slidein.SLDPRT",
+"git_blob": "722eed8a493793ca64540582b4c428fd09ebfb96",
+"url": "https://raw.githubusercontent.com/Hecatron-Cad/Cad.Solidworks.Parts/master/Parts-OpenBuilds/Nuts/T-Nut-M5-Slidein/T-Nut-M5-Slidein.SLDPRT"
+},
+{
+"id": "dev_154",
+"split": "development",
+"repository": "Hecatron-Cad/Cad.Solidworks.Parts",
+"licence": "MIT",
+"path": "Parts-Ooznest/Plates/Threadedrod-Mount-Bottom/Threadedrod-Mount-Bottom.SLDPRT",
+"git_blob": "f35de74b1310f57127ab6d7e97995a26903519ae",
+"url": "https://raw.githubusercontent.com/Hecatron-Cad/Cad.Solidworks.Parts/master/Parts-Ooznest/Plates/Threadedrod-Mount-Bottom/Threadedrod-Mount-Bottom.SLDPRT"
+},
+{
+"id": "dev_155",
+"split": "development",
+"repository": "Hecatron-Cad/Cad.Solidworks.Parts",
+"licence": "MIT",
+"path": "Parts-OpenBuilds/Hardware/Lock Collar/Lock Collar.SLDPRT",
+"git_blob": "e2b22afb9d7df9a0b7733825850f7ba51a7f93a3",
+"url": "https://raw.githubusercontent.com/Hecatron-Cad/Cad.Solidworks.Parts/master/Parts-OpenBuilds/Hardware/Lock%20Collar/Lock%20Collar.SLDPRT"
+},
+{
+"id": "held_156",
+"split": "held-out",
+"repository": "Jesse-Redford/SolidWorks_Pybullet_Integration",
+"licence": "MIT",
+"path": "Test_Files/base.SLDPRT",
+"git_blob": "08af3c396c2223a986f866ce0796f43f2708b842",
+"url": "https://raw.githubusercontent.com/Jesse-Redford/SolidWorks_Pybullet_Integration/master/Test_Files/base.SLDPRT"
+},
+{
+"id": "held_157",
+"split": "held-out",
+"repository": "Jesse-Redford/SolidWorks_Pybullet_Integration",
+"licence": "MIT",
+"path": "Test_Files/arm.SLDPRT",
+"git_blob": "21e64ee721f63438fc8645330eabafea1b20d1e2",
+"url": "https://raw.githubusercontent.com/Jesse-Redford/SolidWorks_Pybullet_Integration/master/Test_Files/arm.SLDPRT"
+},
+{
+"id": "dev_158",
+"split": "development",
+"repository": "Kartik-Singhal26/Beetlebot-Arm",
+"licence": "Apache-2.0",
+"path": "Solidworks Files/motor.SLDPRT",
+"git_blob": "0f6581bfe5543d7ff24b09a5ac2e82c8ae744e0a",
+"url": "https://raw.githubusercontent.com/Kartik-Singhal26/Beetlebot-Arm/master/Solidworks%20Files/motor.SLDPRT"
+},
+{
+"id": "dev_159",
+"split": "development",
+"repository": "Kartik-Singhal26/Beetlebot-Arm",
+"licence": "Apache-2.0",
+"path": "Solidworks Files/SG90.SLDPRT",
+"git_blob": "eae01cf4d1e613e0a0b824e83a11e19c72306b3f",
+"url": "https://raw.githubusercontent.com/Kartik-Singhal26/Beetlebot-Arm/master/Solidworks%20Files/SG90.SLDPRT"
+},
+{
+"id": "dev_160",
+"split": "development",
+"repository": "Kartik-Singhal26/Beetlebot-Arm",
+"licence": "Apache-2.0",
+"path": "Solidworks Files/rotorblade.sldprt",
+"git_blob": "843b0d68e13af99c7e12cde2c6e2420a52a2a1cc",
+"url": "https://raw.githubusercontent.com/Kartik-Singhal26/Beetlebot-Arm/master/Solidworks%20Files/rotorblade.sldprt"
+},
+{
+"id": "dev_161",
+"split": "development",
+"repository": "Kartik-Singhal26/Beetlebot-Arm",
+"licence": "Apache-2.0",
+"path": "Solidworks Files/upperarm.SLDPRT",
+"git_blob": "17c1d3a06c34ad7dd0c37cbb87550d31e7ad195f",
+"url": "https://raw.githubusercontent.com/Kartik-Singhal26/Beetlebot-Arm/master/Solidworks%20Files/upperarm.SLDPRT"
+},
+{
+"id": "dev_162",
+"split": "development",
+"repository": "Kartik-Singhal26/Beetlebot-Arm",
+"licence": "Apache-2.0",
+"path": "Solidworks Files/StationUpper.SLDPRT",
+"git_blob": "33a3f8d18bc4fc032db20befd0d22df84adb645a",
+"url": "https://raw.githubusercontent.com/Kartik-Singhal26/Beetlebot-Arm/master/Solidworks%20Files/StationUpper.SLDPRT"
+},
+{
+"id": "dev_163",
+"split": "development",
+"repository": "MikaboshiDev/SLDW-Escabadora",
+"licence": "Apache-2.0",
+"path": "NUT big.SLDPRT",
+"git_blob": "6c59284cc4a83f6a50d5a5a8dbaf28eefdb6d316",
+"url": "https://raw.githubusercontent.com/MikaboshiDev/SLDW-Escabadora/main/NUT%20big.SLDPRT"
+},
+{
+"id": "dev_164",
+"split": "development",
+"repository": "MikaboshiDev/SLDW-Escabadora",
+"licence": "Apache-2.0",
+"path": "Part3.SLDPRT",
+"git_blob": "f78dcf00d3708c18de2c55e3f540a5b166777e1f",
+"url": "https://raw.githubusercontent.com/MikaboshiDev/SLDW-Escabadora/main/Part3.SLDPRT"
+},
+{
+"id": "dev_165",
+"split": "development",
+"repository": "MikaboshiDev/SLDW-Escabadora",
+"licence": "Apache-2.0",
+"path": "Clam.SLDPRT",
+"git_blob": "e38280abd238957e71565b872dad04bc3f7bffaa",
+"url": "https://raw.githubusercontent.com/MikaboshiDev/SLDW-Escabadora/main/Clam.SLDPRT"
+},
+{
+"id": "dev_166",
+"split": "development",
+"repository": "MikaboshiDev/SLDW-Escabadora",
+"licence": "Apache-2.0",
+"path": "Part4.SLDPRT",
+"git_blob": "a2e9df77d897c5d0854837738e0fe0255b58858e",
+"url": "https://raw.githubusercontent.com/MikaboshiDev/SLDW-Escabadora/main/Part4.SLDPRT"
+},
+{
+"id": "dev_167",
+"split": "development",
+"repository": "MikaboshiDev/SLDW-Escabadora",
+"licence": "Apache-2.0",
+"path": "Veku.SLDPRT",
+"git_blob": "36f30fb4daea73c7c0f451db6f9e7f87967ecc6d",
+"url": "https://raw.githubusercontent.com/MikaboshiDev/SLDW-Escabadora/main/Veku.SLDPRT"
+},
+{
+"id": "dev_168",
+"split": "development",
+"repository": "Olmustur/claude-ile-solidworks",
+"licence": "CC-BY-4.0",
+"path": "modeller/52 - Mekanizma E9 Yuva Yol Mate/261206-312 Kulis Krankı.SLDPRT",
+"git_blob": "ca05149f17997de0105d6b989c49a60cda7afb99",
+"url": "https://raw.githubusercontent.com/Olmustur/claude-ile-solidworks/main/modeller/52%20-%20Mekanizma%20E9%20Yuva%20Yol%20Mate/261206-312%20Kulis%20Krank%C4%B1.SLDPRT"
+},
+{
+"id": "dev_169",
+"split": "development",
+"repository": "Olmustur/claude-ile-solidworks",
+"licence": "CC-BY-4.0",
+"path": "modeller/49 - Mekanizma E6 Etkin Etüt ve Statik Çözüm/261206-294 Lama 100.SLDPRT",
+"git_blob": "1bdb52ba17deb805a7290592a4fd5511534d857b",
+"url": "https://raw.githubusercontent.com/Olmustur/claude-ile-solidworks/main/modeller/49%20-%20Mekanizma%20E6%20Etkin%20Et%C3%BCt%20ve%20Statik%20%C3%87%C3%B6z%C3%BCm/261206-294%20Lama%20100.SLDPRT"
+},
+{
+"id": "dev_170",
+"split": "development",
+"repository": "Olmustur/claude-ile-solidworks",
+"licence": "CC-BY-4.0",
+"path": "modeller/51 - Mekanizma E8 Makas Kaldırıcı/261206-308 Makas Platformu.SLDPRT",
+"git_blob": "3b2e175f66dae204b3f9dc2f8979d5627544cd8e",
+"url": "https://raw.githubusercontent.com/Olmustur/claude-ile-solidworks/main/modeller/51%20-%20Mekanizma%20E8%20Makas%20Kald%C4%B1r%C4%B1c%C4%B1/261206-308%20Makas%20Platformu.SLDPRT"
+},
+{
+"id": "dev_171",
+"split": "development",
+"repository": "Olmustur/claude-ile-solidworks",
+"licence": "CC-BY-4.0",
+"path": "modeller/50 - Mekanizma E7 Vida Mate/261206-305 Somun Bloğu.SLDPRT",
+"git_blob": "d68c9618fc8bec9f3190bc7a6ea89caed345d490",
+"url": "https://raw.githubusercontent.com/Olmustur/claude-ile-solidworks/main/modeller/50%20-%20Mekanizma%20E7%20Vida%20Mate/261206-305%20Somun%20Blo%C4%9Fu.SLDPRT"
+},
+{
+"id": "dev_172",
+"split": "development",
+"repository": "Olmustur/claude-ile-solidworks",
+"licence": "CC-BY-4.0",
+"path": "modeller/36 - Şablon Kod/261202-008 Kod Şablon Doğrulama.SLDPRT",
+"git_blob": "f04319451818d89a409061df33167034cdb73707",
+"url": "https://raw.githubusercontent.com/Olmustur/claude-ile-solidworks/main/modeller/36%20-%20%C5%9Eablon%20Kod/261202-008%20Kod%20%C5%9Eablon%20Do%C4%9Frulama.SLDPRT"
+},
+{
+"id": "held_173",
+"split": "held-out",
+"repository": "Rozakiin/DSA-MX",
+"licence": "MIT",
+"path": "r3-6.SLDPRT",
+"git_blob": "1b58b2056435fb90395648c00ad7130dea492488",
+"url": "https://raw.githubusercontent.com/Rozakiin/DSA-MX/master/r3-6.SLDPRT"
+},
+{
+"id": "held_174",
+"split": "held-out",
+"repository": "Rozakiin/DSA-MX",
+"licence": "MIT",
+"path": "r3-15.SLDPRT",
+"git_blob": "39692ee3981faafc44e84d460985eb9730cebe50",
+"url": "https://raw.githubusercontent.com/Rozakiin/DSA-MX/master/r3-15.SLDPRT"
+},
+{
+"id": "held_175",
+"split": "held-out",
+"repository": "Rozakiin/DSA-MX",
+"licence": "MIT",
+"path": "r3.SLDPRT",
+"git_blob": "bf66f69efa963b2a2d6154fa81b3b0e00f763f73",
+"url": "https://raw.githubusercontent.com/Rozakiin/DSA-MX/master/r3.SLDPRT"
+},
+{
+"id": "held_176",
+"split": "held-out",
+"repository": "Rozakiin/DSA-MX",
+"licence": "MIT",
+"path": "r3-275.SLDPRT",
+"git_blob": "b30d9548c0a027597b30bd7c97fffa6da6343a5e",
+"url": "https://raw.githubusercontent.com/Rozakiin/DSA-MX/master/r3-275.SLDPRT"
+},
+{
+"id": "held_177",
+"split": "held-out",
+"repository": "Rozakiin/DSA-MX",
+"licence": "MIT",
+"path": "r3-6.25.SLDPRT",
+"git_blob": "4f28854bd95ecfbf3b71538b96b7f2af68c8f7a7",
+"url": "https://raw.githubusercontent.com/Rozakiin/DSA-MX/master/r3-6.25.SLDPRT"
+},
+{
+"id": "dev_178",
+"split": "development",
+"repository": "SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks",
+"licence": "Apache-2.0",
+"path": "solid works files/Link 2.SLDPRT",
+"git_blob": "2edca155780370c66ca35da52a902f41ef2fed44",
+"url": "https://raw.githubusercontent.com/SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks/main/solid%20works%20files/Link%202.SLDPRT"
+},
+{
+"id": "dev_179",
+"split": "development",
+"repository": "SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks",
+"licence": "Apache-2.0",
+"path": "solid works files/link 6 and grip holder or attacher.SLDPRT",
+"git_blob": "33cda5da0eea14e08a7da77b57b1d385cc2ab9ed",
+"url": "https://raw.githubusercontent.com/SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks/main/solid%20works%20files/link%206%20and%20grip%20holder%20or%20attacher.SLDPRT"
+},
+{
+"id": "dev_180",
+"split": "development",
+"repository": "SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks",
+"licence": "Apache-2.0",
+"path": "solid works files/Base.SLDPRT",
+"git_blob": "2e1de462353ee92479fc213b875f360166b0a911",
+"url": "https://raw.githubusercontent.com/SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks/main/solid%20works%20files/Base.SLDPRT"
+},
+{
+"id": "dev_181",
+"split": "development",
+"repository": "SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks",
+"licence": "Apache-2.0",
+"path": "solid works files/Link 5.SLDPRT",
+"git_blob": "02031191702a34825fe84d73bdfe0201c4a7f31c",
+"url": "https://raw.githubusercontent.com/SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks/main/solid%20works%20files/Link%205.SLDPRT"
+},
+{
+"id": "dev_182",
+"split": "development",
+"repository": "SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks",
+"licence": "Apache-2.0",
+"path": "solid works files/link 1.SLDPRT",
+"git_blob": "08e69231dc9e6be63b79ceb8063b9cb897e17c35",
+"url": "https://raw.githubusercontent.com/SALAMONAROCKIARAJ/Robotic-Arm-Design-pick-and-place-bot---Solidworks/main/solid%20works%20files/link%201.SLDPRT"
+},
+{
+"id": "held_183",
+"split": "held-out",
+"repository": "Z-billi/roboArm",
+"licence": "MIT",
+"path": "roboArm Model/连杆3.SLDPRT",
+"git_blob": "25637ef737b2783ddfdbe5aa251d2b552efbdcf3",
+"url": "https://raw.githubusercontent.com/Z-billi/roboArm/main/roboArm%20Model/%E8%BF%9E%E6%9D%863.SLDPRT"
+},
+{
+"id": "held_184",
+"split": "held-out",
+"repository": "Z-billi/roboArm",
+"licence": "MIT",
+"path": "roboArm Model/连杆2.SLDPRT",
+"git_blob": "ad5e97e8f10e9c52a4c9f44e765812b4003b9d0c",
+"url": "https://raw.githubusercontent.com/Z-billi/roboArm/main/roboArm%20Model/%E8%BF%9E%E6%9D%862.SLDPRT"
+},
+{
+"id": "held_185",
+"split": "held-out",
+"repository": "Z-billi/roboArm",
+"licence": "MIT",
+"path": "roboArm Model/连接三角.SLDPRT",
+"git_blob": "515637f73ff1253333d407c5a75660b08e9f99e7",
+"url": "https://raw.githubusercontent.com/Z-billi/roboArm/main/roboArm%20Model/%E8%BF%9E%E6%8E%A5%E4%B8%89%E8%A7%92.SLDPRT"
+},
+{
+"id": "held_186",
+"split": "held-out",
+"repository": "Z-billi/roboArm",
+"licence": "MIT",
+"path": "roboArm Model/两侧传动齿轮.SLDPRT",
+"git_blob": "7655d9d1389b234e66b495aa456f75f439734103",
+"url": "https://raw.githubusercontent.com/Z-billi/roboArm/main/roboArm%20Model/%E4%B8%A4%E4%BE%A7%E4%BC%A0%E5%8A%A8%E9%BD%BF%E8%BD%AE.SLDPRT"
+},
+{
+"id": "held_187",
+"split": "held-out",
+"repository": "Z-billi/roboArm",
+"licence": "MIT",
+"path": "roboArm Model/圆柱连接键.SLDPRT",
+"git_blob": "dbb9a5660a5280f102b702907f9864570d35d144",
+"url": "https://raw.githubusercontent.com/Z-billi/roboArm/main/roboArm%20Model/%E5%9C%86%E6%9F%B1%E8%BF%9E%E6%8E%A5%E9%94%AE.SLDPRT"
+},
+{
+"id": "held_188",
+"split": "held-out",
+"repository": "bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-",
+"licence": "MIT",
+"path": "Part Files and Assembly/part files/Base_Linkv2.SLDPRT",
+"git_blob": "ab7abd46766990ce348021f230533a42105dde5c",
+"url": "https://raw.githubusercontent.com/bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-/main/Part%20Files%20and%20Assembly/part%20files/Base_Linkv2.SLDPRT"
+},
+{
+"id": "held_189",
+"split": "held-out",
+"repository": "bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-",
+"licence": "MIT",
+"path": "Part Files and Assembly/part files/Link_5.SLDPRT",
+"git_blob": "510c9b0caca35c23871df8494fc29ee2725c3004",
+"url": "https://raw.githubusercontent.com/bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-/main/Part%20Files%20and%20Assembly/part%20files/Link_5.SLDPRT"
+},
+{
+"id": "held_190",
+"split": "held-out",
+"repository": "bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-",
+"licence": "MIT",
+"path": "Part Files and Assembly/part files/Link_3.SLDPRT",
+"git_blob": "25b78479ee102355dd23c62e988c1f44cfd98a68",
+"url": "https://raw.githubusercontent.com/bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-/main/Part%20Files%20and%20Assembly/part%20files/Link_3.SLDPRT"
+},
+{
+"id": "held_191",
+"split": "held-out",
+"repository": "bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-",
+"licence": "MIT",
+"path": "Part Files and Assembly/part files/Link_6.SLDPRT",
+"git_blob": "7bab29b6542625fd369e68d504fd2ac3ad506a22",
+"url": "https://raw.githubusercontent.com/bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-/main/Part%20Files%20and%20Assembly/part%20files/Link_6.SLDPRT"
+},
+{
+"id": "held_192",
+"split": "held-out",
+"repository": "bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-",
+"licence": "MIT",
+"path": "Part Files and Assembly/part files/Link_4.SLDPRT",
+"git_blob": "8926cbba03a16df12b535d3a78fdd532b316d777",
+"url": "https://raw.githubusercontent.com/bharadwaj-chukkala/ROS-Simulation-of-KUKA-LBR-iiwa-manipulator-/main/Part%20Files%20and%20Assembly/part%20files/Link_4.SLDPRT"
+},
+{
+"id": "held_193",
+"split": "held-out",
+"repository": "blussyya/solidworks-converters",
+"licence": "Apache-2.0",
+"path": "samples/sw2022/C00_cube_10mm.SLDPRT",
+"git_blob": "cf53c9b99b7cbd3b5b6b5303b972f967fdaefcd6",
+"url": "https://raw.githubusercontent.com/blussyya/solidworks-converters/main/samples/sw2022/C00_cube_10mm.SLDPRT"
+},
+{
+"id": "held_194",
+"split": "held-out",
+"repository": "blussyya/solidworks-converters",
+"licence": "Apache-2.0",
+"path": "samples/sw2022/C15_torus.SLDPRT",
+"git_blob": "078875b9a62b07e62ce29bc06663e0869c784aba",
+"url": "https://raw.githubusercontent.com/blussyya/solidworks-converters/main/samples/sw2022/C15_torus.SLDPRT"
+},
+{
+"id": "held_195",
+"split": "held-out",
+"repository": "blussyya/solidworks-converters",
+"licence": "Apache-2.0",
+"path": "samples/sw2022/C04_cube_hole_5mm.SLDPRT",
+"git_blob": "9748d54a7c1c30c30b1bc56a2310f55ba71d9b0b",
+"url": "https://raw.githubusercontent.com/blussyya/solidworks-converters/main/samples/sw2022/C04_cube_hole_5mm.SLDPRT"
+},
+{
+"id": "held_196",
+"split": "held-out",
+"repository": "blussyya/solidworks-converters",
+"licence": "Apache-2.0",
+"path": "samples/sw2011/C10_cube_shell_1mm.SLDPRT",
+"git_blob": "0b9705c3c14d72816a527171e89b42028662b6a7",
+"url": "https://raw.githubusercontent.com/blussyya/solidworks-converters/main/samples/sw2011/C10_cube_shell_1mm.SLDPRT"
+},
+{
+"id": "dev_197",
+"split": "development",
+"repository": "cy3486/sw18-optical-elements",
+"licence": "MIT",
+"path": "SFG.SLDPRT",
+"git_blob": "c951bb5464603921ab78c39d2704156e09e8051b",
+"url": "https://raw.githubusercontent.com/cy3486/sw18-optical-elements/main/SFG.SLDPRT"
+},
+{
+"id": "dev_198",
+"split": "development",
+"repository": "cy3486/sw18-optical-elements",
+"licence": "MIT",
+"path": "ao_lens.SLDPRT",
+"git_blob": "3c77fea3b93c4d4d40fbcd2ecde6a9b44edaa05e",
+"url": "https://raw.githubusercontent.com/cy3486/sw18-optical-elements/main/ao_lens.SLDPRT"
+},
+{
+"id": "dev_199",
+"split": "development",
+"repository": "cy3486/sw18-optical-elements",
+"licence": "MIT",
+"path": "hwp.SLDPRT",
+"git_blob": "9b47dc867b337c9f8dbd9dbb98d32bfe6fc2e51d",
+"url": "https://raw.githubusercontent.com/cy3486/sw18-optical-elements/main/hwp.SLDPRT"
+},
+{
+"id": "dev_200",
+"split": "development",
+"repository": "cy3486/sw18-optical-elements",
+"licence": "MIT",
+"path": "hwpjiazi.SLDPRT",
+"git_blob": "0afe950a367ed0dfa47eee2d4f2e76f62ec12a03",
+"url": "https://raw.githubusercontent.com/cy3486/sw18-optical-elements/main/hwpjiazi.SLDPRT"
+},
+{
+"id": "dev_201",
+"split": "development",
+"repository": "cy3486/sw18-optical-elements",
+"licence": "MIT",
+"path": "etalon.SLDPRT",
+"git_blob": "f413427d4f28dcd3008666c59414c550cb695d18",
+"url": "https://raw.githubusercontent.com/cy3486/sw18-optical-elements/main/etalon.SLDPRT"
+},
+{
+"id": "held_202",
+"split": "held-out",
+"repository": "czm-mmm/rr-robot-arm-stm32",
+"licence": "MIT",
+"path": "mechanical/机械臂+夹爪/60同步轮10.SLDPRT",
+"git_blob": "963d1869723a23ddd1046cbf3d9794a03b753e1a",
+"url": "https://raw.githubusercontent.com/czm-mmm/rr-robot-arm-stm32/main/mechanical/%E6%9C%BA%E6%A2%B0%E8%87%82%2B%E5%A4%B9%E7%88%AA/60%E5%90%8C%E6%AD%A5%E8%BD%AE10.SLDPRT"
+},
+{
+"id": "held_203",
+"split": "held-out",
+"repository": "czm-mmm/rr-robot-arm-stm32",
+"licence": "MIT",
+"path": "mechanical/机械臂+夹爪/法兰.SLDPRT",
+"git_blob": "b20644efc3e474c59dd3cbe7ee9ea5709a565767",
+"url": "https://raw.githubusercontent.com/czm-mmm/rr-robot-arm-stm32/main/mechanical/%E6%9C%BA%E6%A2%B0%E8%87%82%2B%E5%A4%B9%E7%88%AA/%E6%B3%95%E5%85%B0.SLDPRT"
+},
+{
+"id": "held_204",
+"split": "held-out",
+"repository": "czm-mmm/rr-robot-arm-stm32",
+"licence": "MIT",
+"path": "mechanical/机械臂+夹爪/H05_法兰止转销.SLDPRT",
+"git_blob": "c3cedf2f41a571d9dc7f48f5bbb88fb18d8cbff4",
+"url": "https://raw.githubusercontent.com/czm-mmm/rr-robot-arm-stm32/main/mechanical/%E6%9C%BA%E6%A2%B0%E8%87%82%2B%E5%A4%B9%E7%88%AA/H05_%E6%B3%95%E5%85%B0%E6%AD%A2%E8%BD%AC%E9%94%80.SLDPRT"
+},
+{
+"id": "held_205",
+"split": "held-out",
+"repository": "czm-mmm/rr-robot-arm-stm32",
+"licence": "MIT",
+"path": "mechanical/机械臂+夹爪/P01_TPU右夹指.SLDPRT",
+"git_blob": "5f3ce5d2f5d19413145d57b20abdd0f3d69cc9fd",
+"url": "https://raw.githubusercontent.com/czm-mmm/rr-robot-arm-stm32/main/mechanical/%E6%9C%BA%E6%A2%B0%E8%87%82%2B%E5%A4%B9%E7%88%AA/P01_TPU%E5%8F%B3%E5%A4%B9%E6%8C%87.SLDPRT"
+},
+{
+"id": "held_206",
+"split": "held-out",
+"repository": "czm-mmm/rr-robot-arm-stm32",
+"licence": "MIT",
+"path": "mechanical/机械臂+夹爪/P03_右叉座.SLDPRT",
+"git_blob": "e685c1474e11fd7ba20d3d8b6e98930f7e749ce7",
+"url": "https://raw.githubusercontent.com/czm-mmm/rr-robot-arm-stm32/main/mechanical/%E6%9C%BA%E6%A2%B0%E8%87%82%2B%E5%A4%B9%E7%88%AA/P03_%E5%8F%B3%E5%8F%89%E5%BA%A7.SLDPRT"
+},
+{
+"id": "dev_207",
+"split": "development",
+"repository": "fyjgtddco/DSH-SW-and-CAD",
+"licence": "MIT",
+"path": "engineering/DSH_大臂.SLDPRT",
+"git_blob": "8deee057ba0d106ffd2996263a64be58218b057e",
+"url": "https://raw.githubusercontent.com/fyjgtddco/DSH-SW-and-CAD/main/engineering/DSH_%E5%A4%A7%E8%87%82.SLDPRT"
+},
+{
+"id": "dev_208",
+"split": "development",
+"repository": "fyjgtddco/DSH-SW-and-CAD",
+"licence": "MIT",
+"path": "engineering/examples/DSH_腕法兰.SLDPRT",
+"git_blob": "74f47f74b8944c0706e5b3759cffb34a156c7df0",
+"url": "https://raw.githubusercontent.com/fyjgtddco/DSH-SW-and-CAD/main/engineering/examples/DSH_%E8%85%95%E6%B3%95%E5%85%B0.SLDPRT"
+},
+{
+"id": "dev_209",
+"split": "development",
+"repository": "fyjgtddco/DSH-SW-and-CAD",
+"licence": "MIT",
+"path": "engineering/examples/DSH_小臂.SLDPRT",
+"git_blob": "4d4298db34b7b811df7777db453e9519ab8cde70",
+"url": "https://raw.githubusercontent.com/fyjgtddco/DSH-SW-and-CAD/main/engineering/examples/DSH_%E5%B0%8F%E8%87%82.SLDPRT"
+},
+{
+"id": "dev_210",
+"split": "development",
+"repository": "fyjgtddco/DSH-SW-and-CAD",
+"licence": "MIT",
+"path": "engineering/examples/DSH_夹爪.SLDPRT",
+"git_blob": "7badb18fe711333046b1997e70d2fab289fb4a10",
+"url": "https://raw.githubusercontent.com/fyjgtddco/DSH-SW-and-CAD/main/engineering/examples/DSH_%E5%A4%B9%E7%88%AA.SLDPRT"
+},
+{
+"id": "dev_211",
+"split": "development",
+"repository": "fyjgtddco/DSH-SW-and-CAD",
+"licence": "MIT",
+"path": "engineering/DSH_横梁.SLDPRT",
+"git_blob": "d5e7f4e3fa3a839372f38b42f99cdca8f3593a29",
+"url": "https://raw.githubusercontent.com/fyjgtddco/DSH-SW-and-CAD/main/engineering/DSH_%E6%A8%AA%E6%A2%81.SLDPRT"
+},
+{
+"id": "held_212",
+"split": "held-out",
+"repository": "hineybush/CherryMX",
+"licence": "MIT",
+"path": "r3 legended/SLDPRT/PgDn.SLDPRT",
+"git_blob": "aa71bc87f2d4e04b589aaa34beb4caba04b05c3b",
+"url": "https://raw.githubusercontent.com/hineybush/CherryMX/master/r3%20legended/SLDPRT/PgDn.SLDPRT"
+},
+{
+"id": "held_213",
+"split": "held-out",
+"repository": "hineybush/CherryMX",
+"licence": "MIT",
+"path": "r1 legended/SLDPRT/8.SLDPRT",
+"git_blob": "0a7d56119bcf0d5b7a6b5904c48488fb166ce9a3",
+"url": "https://raw.githubusercontent.com/hineybush/CherryMX/master/r1%20legended/SLDPRT/8.SLDPRT"
+},
+{
+"id": "held_214",
+"split": "held-out",
+"repository": "hineybush/CherryMX",
+"licence": "MIT",
+"path": "r2 legended/SLDPRT/15/Delete 15.SLDPRT",
+"git_blob": "07cd3b0c3624e153c0ccabc5d17f47db889514e4",
+"url": "https://raw.githubusercontent.com/hineybush/CherryMX/master/r2%20legended/SLDPRT/15/Delete%2015.SLDPRT"
+},
+{
+"id": "held_215",
+"split": "held-out",
+"repository": "hineybush/CherryMX",
+"licence": "MIT",
+"path": "r1 legended/SLDPRT/NUM Divide_icon.SLDPRT",
+"git_blob": "963389b87be736ee60302e555e309a37594ad726",
+"url": "https://raw.githubusercontent.com/hineybush/CherryMX/master/r1%20legended/SLDPRT/NUM%20Divide_icon.SLDPRT"
+},
+{
+"id": "held_216",
+"split": "held-out",
+"repository": "hineybush/CherryMX",
+"licence": "MIT",
+"path": "r4 legended/SLDPRT/2up/Enter Icon.SLDPRT",
+"git_blob": "6b7952f800e31bc6f9fc3c4d5d54a5751c97a8b9",
+"url": "https://raw.githubusercontent.com/hineybush/CherryMX/master/r4%20legended/SLDPRT/2up/Enter%20Icon.SLDPRT"
+},
+{
+"id": "held_217",
+"split": "held-out",
+"repository": "hineybush/SAcaps",
+"licence": "MIT",
+"path": "1u-r2-4.SLDPRT",
+"git_blob": "b43d249175ec7df974fe8091078cb62ccd157a2f",
+"url": "https://raw.githubusercontent.com/hineybush/SAcaps/master/1u-r2-4.SLDPRT"
+},
+{
+"id": "held_218",
+"split": "held-out",
+"repository": "hineybush/SAcaps",
+"licence": "MIT",
+"path": "275u-r3.SLDPRT",
+"git_blob": "576eaccdba6aa5309ec5096467082c7a095f205b",
+"url": "https://raw.githubusercontent.com/hineybush/SAcaps/master/275u-r3.SLDPRT"
+},
+{
+"id": "held_219",
+"split": "held-out",
+"repository": "hineybush/SAcaps",
+"licence": "MIT",
+"path": "125u-r3.SLDPRT",
+"git_blob": "591ca925cd456bfcc4f9d0572bc495fdc26c97d0",
+"url": "https://raw.githubusercontent.com/hineybush/SAcaps/master/125u-r3.SLDPRT"
+},
+{
+"id": "held_220",
+"split": "held-out",
+"repository": "hineybush/SAcaps",
+"licence": "MIT",
+"path": "125u-r1.SLDPRT",
+"git_blob": "1c17856d7b41afbd905921044dacc9cf0f13fda3",
+"url": "https://raw.githubusercontent.com/hineybush/SAcaps/master/125u-r1.SLDPRT"
+},
+{
+"id": "held_221",
+"split": "held-out",
+"repository": "hineybush/SAcaps",
+"licence": "MIT",
+"path": "2u-r2-4.SLDPRT",
+"git_blob": "66d568135ef206bcf0c6d5c3c242de775ea6224b",
+"url": "https://raw.githubusercontent.com/hineybush/SAcaps/master/2u-r2-4.SLDPRT"
+},
+{
+"id": "held_222",
+"split": "held-out",
+"repository": "ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI",
+"licence": "MIT",
+"path": "SolidWorks_Robotic_Arm_7_DOF/End.SLDPRT",
+"git_blob": "6d5c53cba2370f89a6a938d1f3c89dc127686129",
+"url": "https://raw.githubusercontent.com/ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI/main/SolidWorks_Robotic_Arm_7_DOF/End.SLDPRT"
+},
+{
+"id": "held_223",
+"split": "held-out",
+"repository": "ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI",
+"licence": "MIT",
+"path": "SolidWorks_Robotic_Arm_7_DOF/Part1.SLDPRT",
+"git_blob": "aece32efde0adaa5da4ae8a4e5af9de62f047460",
+"url": "https://raw.githubusercontent.com/ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI/main/SolidWorks_Robotic_Arm_7_DOF/Part1.SLDPRT"
+},
+{
+"id": "held_224",
+"split": "held-out",
+"repository": "ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI",
+"licence": "MIT",
+"path": "SolidWorks_Robotic_Arm_7_DOF/Part3.SLDPRT",
+"git_blob": "c148d40e6e9697fe658cf8bc3fb152226e9383c9",
+"url": "https://raw.githubusercontent.com/ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI/main/SolidWorks_Robotic_Arm_7_DOF/Part3.SLDPRT"
+},
+{
+"id": "held_225",
+"split": "held-out",
+"repository": "ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI",
+"licence": "MIT",
+"path": "SolidWorks_Robotic_Arm_7_DOF/Pièce1.SLDPRT",
+"git_blob": "11d71b3923be30417239f1e7058c7e20bfe1d921",
+"url": "https://raw.githubusercontent.com/ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI/main/SolidWorks_Robotic_Arm_7_DOF/Pi%C3%A8ce1.SLDPRT"
+},
+{
+"id": "held_226",
+"split": "held-out",
+"repository": "ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI",
+"licence": "MIT",
+"path": "SolidWorks_Robotic_Arm_7_DOF/Part2.SLDPRT",
+"git_blob": "bbbe32b745db3ad14ec63b007aecaa52b931e7a1",
+"url": "https://raw.githubusercontent.com/ingeniously/Robotic_Arm_Real_Time_Control_Using_Matlab_GUI/main/SolidWorks_Robotic_Arm_7_DOF/Part2.SLDPRT"
+},
+{
+"id": "held_227",
+"split": "held-out",
+"repository": "joshua-nguyen21/Quadruped-robot-V1-",
+"licence": "Apache-2.0",
+"path": "Dog Frame V1/connector.SLDPRT",
+"git_blob": "fe61b1d1b9b0a243cb056fb27dd0b8bf2f59d080",
+"url": "https://raw.githubusercontent.com/joshua-nguyen21/Quadruped-robot-V1-/main/Dog%20Frame%20V1/connector.SLDPRT"
+},
+{
+"id": "held_228",
+"split": "held-out",
+"repository": "joshua-nguyen21/Quadruped-robot-V1-",
+"licence": "Apache-2.0",
+"path": "Dog Frame V1/horn extension.SLDPRT",
+"git_blob": "4eb9ea3b3fbabe8ad5572fdae3a9a720a238111c",
+"url": "https://raw.githubusercontent.com/joshua-nguyen21/Quadruped-robot-V1-/main/Dog%20Frame%20V1/horn%20extension.SLDPRT"
+},
+{
+"id": "held_229",
+"split": "held-out",
+"repository": "joshua-nguyen21/Quadruped-robot-V1-",
+"licence": "Apache-2.0",
+"path": "Dog Frame V1/connector v2.SLDPRT",
+"git_blob": "29bc77ad96d2863ef0dc2b9a70d9d17a9a58ab0d",
+"url": "https://raw.githubusercontent.com/joshua-nguyen21/Quadruped-robot-V1-/main/Dog%20Frame%20V1/connector%20v2.SLDPRT"
+},
+{
+"id": "held_230",
+"split": "held-out",
+"repository": "joshua-nguyen21/Quadruped-robot-V1-",
+"licence": "Apache-2.0",
+"path": "Dog Frame V1/servo mount modified servo.SLDPRT",
+"git_blob": "d0239d2105899dc30233e3ee3de6f4503ce336fc",
+"url": "https://raw.githubusercontent.com/joshua-nguyen21/Quadruped-robot-V1-/main/Dog%20Frame%20V1/servo%20mount%20modified%20servo.SLDPRT"
+},
+{
+"id": "held_231",
+"split": "held-out",
+"repository": "joshua-nguyen21/Quadruped-robot-V1-",
+"licence": "Apache-2.0",
+"path": "Dog Frame V1/upper leg.SLDPRT",
+"git_blob": "b89b0905da9e0a624d190b90eb3c51b57abef0c3",
+"url": "https://raw.githubusercontent.com/joshua-nguyen21/Quadruped-robot-V1-/main/Dog%20Frame%20V1/upper%20leg.SLDPRT"
+},
+{
+"id": "dev_232",
+"split": "development",
+"repository": "joshvillbrandt/Mecanumbot-CAD",
+"licence": "Apache-2.0",
+"path": "library/hardware/92095A177.SLDPRT",
+"git_blob": "2411967a094a03f522c66ce31bd9d09eb838b9c9",
+"url": "https://raw.githubusercontent.com/joshvillbrandt/Mecanumbot-CAD/master/library/hardware/92095A177.SLDPRT"
+},
+{
+"id": "dev_233",
+"split": "development",
+"repository": "joshvillbrandt/Mecanumbot-CAD",
+"licence": "Apache-2.0",
+"path": "library/components/IDEC XA1E-BV3U01K-R.SLDPRT",
+"git_blob": "21773882bc39ed16867cecb4991c8c6997a3f7ea",
+"url": "https://raw.githubusercontent.com/joshvillbrandt/Mecanumbot-CAD/master/library/components/IDEC%20XA1E-BV3U01K-R.SLDPRT"
+},
+{
+"id": "dev_234",
+"split": "development",
+"repository": "joshvillbrandt/Mecanumbot-CAD",
+"licence": "Apache-2.0",
+"path": "Body Back Cover.SLDPRT",
+"git_blob": "360c42f6b627d0c9c88450d09d416e6dddf2c2f0",
+"url": "https://raw.githubusercontent.com/joshvillbrandt/Mecanumbot-CAD/master/Body%20Back%20Cover.SLDPRT"
+},
+{
+"id": "dev_235",
+"split": "development",
+"repository": "joshvillbrandt/Mecanumbot-CAD",
+"licence": "Apache-2.0",
+"path": "library/components/Microsoft Kinect FOV.SLDPRT",
+"git_blob": "c6fddf630f914abafa01bc679e223703b12d6897",
+"url": "https://raw.githubusercontent.com/joshvillbrandt/Mecanumbot-CAD/master/library/components/Microsoft%20Kinect%20FOV.SLDPRT"
+},
+{
+"id": "dev_236",
+"split": "development",
+"repository": "joshvillbrandt/Mecanumbot-CAD",
+"licence": "Apache-2.0",
+"path": "Wheel Hub.SLDPRT",
+"git_blob": "60cbb6d039c4ba13177e2626cdd01204a4f79a9c",
+"url": "https://raw.githubusercontent.com/joshvillbrandt/Mecanumbot-CAD/master/Wheel%20Hub.SLDPRT"
+},
+{
+"id": "held_237",
+"split": "held-out",
+"repository": "jsk-ros-pkg/solidworks_urdf_exporter2",
+"licence": "Apache-2.0",
+"path": "examples/jefy/cad/leg_link1_krs.SLDPRT",
+"git_blob": "3d698d3bff737b4276aa3d3d2a37e452e4647a06",
+"url": "https://raw.githubusercontent.com/jsk-ros-pkg/solidworks_urdf_exporter2/main/examples/jefy/cad/leg_link1_krs.SLDPRT"
+},
+{
+"id": "held_238",
+"split": "held-out",
+"repository": "jsk-ros-pkg/solidworks_urdf_exporter2",
+"licence": "Apache-2.0",
+"path": "examples/hook_robot/cad/arm.SLDPRT",
+"git_blob": "66741a60c36a837dd380e2c93085ce31dc54b893",
+"url": "https://raw.githubusercontent.com/jsk-ros-pkg/solidworks_urdf_exporter2/main/examples/hook_robot/cad/arm.SLDPRT"
+},
+{
+"id": "held_239",
+"split": "held-out",
+"repository": "jsk-ros-pkg/solidworks_urdf_exporter2",
+"licence": "Apache-2.0",
+"path": "examples/jefy/cad/small_diameter_hornB.SLDPRT",
+"git_blob": "356d3ea6e79a9cab8702434949c79e438a4ebe40",
+"url": "https://raw.githubusercontent.com/jsk-ros-pkg/solidworks_urdf_exporter2/main/examples/jefy/cad/small_diameter_hornB.SLDPRT"
+},
+{
+"id": "held_240",
+"split": "held-out",
+"repository": "jsk-ros-pkg/solidworks_urdf_exporter2",
+"licence": "Apache-2.0",
+"path": "examples/jefy/cad/body_krs.SLDPRT",
+"git_blob": "10fbac04f8ccb26307a68a277030ef716a30d502",
+"url": "https://raw.githubusercontent.com/jsk-ros-pkg/solidworks_urdf_exporter2/main/examples/jefy/cad/body_krs.SLDPRT"
+},
+{
+"id": "held_241",
+"split": "held-out",
+"repository": "jsk-ros-pkg/solidworks_urdf_exporter2",
+"licence": "Apache-2.0",
+"path": "examples/jefy/cad/lid_krs.SLDPRT",
+"git_blob": "1662917cce13a4349317f846bb7719dbdb0a303e",
+"url": "https://raw.githubusercontent.com/jsk-ros-pkg/solidworks_urdf_exporter2/main/examples/jefy/cad/lid_krs.SLDPRT"
+},
+{
+"id": "dev_242",
+"split": "development",
+"repository": "juliusjj25/z-umbilical_mod",
+"licence": "GPL-3.0",
+"path": "CAD/Solidworks/Gantry_Umbilical_Mount_No_Board.SLDPRT",
+"git_blob": "963266c737d6f6e00a9400ddf19c173409c61831",
+"url": "https://raw.githubusercontent.com/juliusjj25/z-umbilical_mod/main/CAD/Solidworks/Gantry_Umbilical_Mount_No_Board.SLDPRT"
+},
+{
+"id": "dev_243",
+"split": "development",
+"repository": "juliusjj25/z-umbilical_mod",
+"licence": "GPL-3.0",
+"path": "CAD/Solidworks/Gantry_Umbilical_Mount_GBB15.SLDPRT",
+"git_blob": "3cd7e5d5e2064db2a22249e3feae34f3024cdcb5",
+"url": "https://raw.githubusercontent.com/juliusjj25/z-umbilical_mod/main/CAD/Solidworks/Gantry_Umbilical_Mount_GBB15.SLDPRT"
+},
+{
+"id": "dev_244",
+"split": "development",
+"repository": "juliusjj25/z-umbilical_mod",
+"licence": "GPL-3.0",
+"path": "CAD/Solidworks/Gantry_Umbilical_Mount_PITB.SLDPRT",
+"git_blob": "90b1bf5d410df261f3f519d181cd76873a670624",
+"url": "https://raw.githubusercontent.com/juliusjj25/z-umbilical_mod/main/CAD/Solidworks/Gantry_Umbilical_Mount_PITB.SLDPRT"
+},
+{
+"id": "dev_245",
+"split": "development",
+"repository": "juliusjj25/z-umbilical_mod",
+"licence": "GPL-3.0",
+"path": "CAD/Solidworks/Z_Umbilical_Mount.SLDPRT",
+"git_blob": "72eb056183b8da1f26bd5ac1a00a9f2501cbcfc0",
+"url": "https://raw.githubusercontent.com/juliusjj25/z-umbilical_mod/main/CAD/Solidworks/Z_Umbilical_Mount.SLDPRT"
+},
+{
+"id": "dev_246",
+"split": "development",
+"repository": "macfly1202/3d_printing_design",
+"licence": "Apache-2.0",
+"path": "markku_addon_hgP402/markku_adapt_hg_p402_front.SLDPRT",
+"git_blob": "9f2e046cb9070852a6fe4558ca62432d3b3b2cf6",
+"url": "https://raw.githubusercontent.com/macfly1202/3d_printing_design/master/markku_addon_hgP402/markku_adapt_hg_p402_front.SLDPRT"
+},
+{
+"id": "dev_247",
+"split": "development",
+"repository": "macfly1202/3d_printing_design",
+"licence": "Apache-2.0",
+"path": "goblin/LiIon_parechocBaterie/PareChocBatterie_v6.SLDPRT",
+"git_blob": "fb38d7b448c2a65afec6d2073aed445f2e6df1cd",
+"url": "https://raw.githubusercontent.com/macfly1202/3d_printing_design/master/goblin/LiIon_parechocBaterie/PareChocBatterie_v6.SLDPRT"
+},
+{
+"id": "dev_248",
+"split": "development",
+"repository": "macfly1202/3d_printing_design",
+"licence": "Apache-2.0",
+"path": "goblin/esc/esc_v7_all.SLDPRT",
+"git_blob": "a29d30792313f269c7de633e7863f37f7e5c7f20",
+"url": "https://raw.githubusercontent.com/macfly1202/3d_printing_design/master/goblin/esc/esc_v7_all.SLDPRT"
+},
+{
+"id": "dev_249",
+"split": "development",
+"repository": "macfly1202/3d_printing_design",
+"licence": "Apache-2.0",
+"path": "goblin/LiIon_parechocBaterie/PareChocBatterie_v4.SLDPRT",
+"git_blob": "a8dc79c687f15916f5cca5f1f1194d1012c8c1dc",
+"url": "https://raw.githubusercontent.com/macfly1202/3d_printing_design/master/goblin/LiIon_parechocBaterie/PareChocBatterie_v4.SLDPRT"
+},
+{
+"id": "dev_250",
+"split": "development",
+"repository": "macfly1202/3d_printing_design",
+"licence": "Apache-2.0",
+"path": "goblin/pitot/pitot_v5.SLDPRT",
+"git_blob": "9ae42858e82e64eee60a671e2ad3dc46e1c622b2",
+"url": "https://raw.githubusercontent.com/macfly1202/3d_printing_design/master/goblin/pitot/pitot_v5.SLDPRT"
+},
+{
+"id": "dev_251",
+"split": "development",
+"repository": "mahyaret/SUF",
+"licence": "Apache-2.0",
+"path": "FingerAttach.sldprt",
+"git_blob": "af7db432767e3c99fa3e73a685e381b2498200c0",
+"url": "https://raw.githubusercontent.com/mahyaret/SUF/master/FingerAttach.sldprt"
+},
+{
+"id": "dev_252",
+"split": "development",
+"repository": "mahyaret/SUF",
+"licence": "Apache-2.0",
+"path": "ShaftProximal.SLDPRT",
+"git_blob": "688e1c276d6ed43f0ba915a5251ba0d7faf45b7f",
+"url": "https://raw.githubusercontent.com/mahyaret/SUF/master/ShaftProximal.SLDPRT"
+},
+{
+"id": "dev_253",
+"split": "development",
+"repository": "mahyaret/SUF",
+"licence": "Apache-2.0",
+"path": "LoadCell.SLDPRT",
+"git_blob": "8f0ead71fe0044ba33c993769ddf0db5a7ba7789",
+"url": "https://raw.githubusercontent.com/mahyaret/SUF/master/LoadCell.SLDPRT"
+},
+{
+"id": "dev_254",
+"split": "development",
+"repository": "mahyaret/SUF",
+"licence": "Apache-2.0",
+"path": "Spacer.SLDPRT",
+"git_blob": "c019c041fe8adfd17968200099f7574b4c1e6051",
+"url": "https://raw.githubusercontent.com/mahyaret/SUF/master/Spacer.SLDPRT"
+},
+{
+"id": "dev_255",
+"split": "development",
+"repository": "mahyaret/SUF",
+"licence": "Apache-2.0",
+"path": "M3 X 10mm Screw.SLDPRT",
+"git_blob": "04e08c3df40c66595eb14b8e546bab9d83a39ce2",
+"url": "https://raw.githubusercontent.com/mahyaret/SUF/master/M3%20X%2010mm%20Screw.SLDPRT"
+},
+{
+"id": "held_256",
+"split": "held-out",
+"repository": "qdaia/Auto-SolidWorks",
+"licence": "MIT",
+"path": "plugins/auto-solidworks/skills/auto-solidworks/references/progressive-native-evidence/完整孔板.sldprt",
+"git_blob": "3ae982d71bf185566c8ac79f465c39f79ffa3b0d",
+"url": "https://raw.githubusercontent.com/qdaia/Auto-SolidWorks/main/plugins/auto-solidworks/skills/auto-solidworks/references/progressive-native-evidence/%E5%AE%8C%E6%95%B4%E5%AD%94%E6%9D%BF.sldprt"
+},
+{
+"id": "held_257",
+"split": "held-out",
+"repository": "qdaia/Auto-SolidWorks",
+"licence": "MIT",
+"path": "plugins/auto-solidworks/skills/auto-solidworks/references/progressive-native-evidence/底座阶段.SLDPRT",
+"git_blob": "2365fd56aafd6929a9c4b67f21986cca35b65536",
+"url": "https://raw.githubusercontent.com/qdaia/Auto-SolidWorks/main/plugins/auto-solidworks/skills/auto-solidworks/references/progressive-native-evidence/%E5%BA%95%E5%BA%A7%E9%98%B6%E6%AE%B5.SLDPRT"
+},
+{
+"id": "held_258",
+"split": "held-out",
+"repository": "sasa262006/Autonomous-Sumo-Robot-System",
+"licence": "MIT",
+"path": "Hardware/Native Files/jig_ga25.SLDPRT",
+"git_blob": "57e3fd603ac38477fde995a2c740526dd179f76b",
+"url": "https://raw.githubusercontent.com/sasa262006/Autonomous-Sumo-Robot-System/main/Hardware/Native%20Files/jig_ga25.SLDPRT"
+},
+{
+"id": "held_259",
+"split": "held-out",
+"repository": "sasa262006/Autonomous-Sumo-Robot-System",
+"licence": "MIT",
+"path": "Hardware/Native Files/Slide Supporter.SLDPRT",
+"git_blob": "35635e6d90b41cf18b992ca51f63988c9b0c4fbc",
+"url": "https://raw.githubusercontent.com/sasa262006/Autonomous-Sumo-Robot-System/main/Hardware/Native%20Files/Slide%20Supporter.SLDPRT"
+},
+{
+"id": "held_260",
+"split": "held-out",
+"repository": "sasa262006/Autonomous-Sumo-Robot-System",
+"licence": "MIT",
+"path": "Hardware/Native Files/HCSR04 Ultrasonic Sensor.SLDPRT",
+"git_blob": "55297e3a0209e867be04dcee169f9fbd7b99d2c4",
+"url": "https://raw.githubusercontent.com/sasa262006/Autonomous-Sumo-Robot-System/main/Hardware/Native%20Files/HCSR04%20Ultrasonic%20Sensor.SLDPRT"
+},
+{
+"id": "held_261",
+"split": "held-out",
+"repository": "sasa262006/Autonomous-Sumo-Robot-System",
+"licence": "MIT",
+"path": "Hardware/Native Files/basee.SLDPRT",
+"git_blob": "6f8c95db20770a952d4bf826acb5f9bd67331cf7",
+"url": "https://raw.githubusercontent.com/sasa262006/Autonomous-Sumo-Robot-System/main/Hardware/Native%20Files/basee.SLDPRT"
+},
+{
+"id": "held_262",
+"split": "held-out",
+"repository": "sasa262006/Autonomous-Sumo-Robot-System",
+"licence": "MIT",
+"path": "Hardware/Native Files/slide.SLDPRT",
+"git_blob": "58361e942d611c83283dc40664d3373b3b42a343",
+"url": "https://raw.githubusercontent.com/sasa262006/Autonomous-Sumo-Robot-System/main/Hardware/Native%20Files/slide.SLDPRT"
+},
+{
+"id": "held_263",
+"split": "held-out",
+"repository": "swarmland/open-sldprt-read-solidworks-parts-without-solidw",
+"licence": "MIT",
+"path": "tests/fixtures/sw2022-loft/model.SLDPRT",
+"git_blob": "c79125a00350f56b78c3065f12efcb51e439acb1",
+"url": "https://raw.githubusercontent.com/swarmland/open-sldprt-read-solidworks-parts-without-solidw/main/tests/fixtures/sw2022-loft/model.SLDPRT"
+},
+{
+"id": "held_264",
+"split": "held-out",
+"repository": "swarmland/open-sldprt-read-solidworks-parts-without-solidw",
+"licence": "MIT",
+"path": "tests/fixtures/sw2022-cube/model.SLDPRT",
+"git_blob": "2cc2b2677be835ff83b8f2ed5ddf00c7abc1ad82",
+"url": "https://raw.githubusercontent.com/swarmland/open-sldprt-read-solidworks-parts-without-solidw/main/tests/fixtures/sw2022-cube/model.SLDPRT"
+},
+{
+"id": "held_265",
+"split": "held-out",
+"repository": "swarmland/open-sldprt-read-solidworks-parts-without-solidw",
+"licence": "MIT",
+"path": "tests/fixtures/sw2022-crossed-cylinders/model.SLDPRT",
+"git_blob": "69af9528cecde4a4938e22b018d18d3073668eac",
+"url": "https://raw.githubusercontent.com/swarmland/open-sldprt-read-solidworks-parts-without-solidw/main/tests/fixtures/sw2022-crossed-cylinders/model.SLDPRT"
+},
+{
+"id": "held_266",
+"split": "held-out",
+"repository": "swarmland/open-sldprt-read-solidworks-parts-without-solidw",
+"licence": "MIT",
+"path": "tests/fixtures/sw2022-fillet/model.SLDPRT",
+"git_blob": "e35c0f3fc377e0392845207229a9d3594f81223e",
+"url": "https://raw.githubusercontent.com/swarmland/open-sldprt-read-solidworks-parts-without-solidw/main/tests/fixtures/sw2022-fillet/model.SLDPRT"
+},
+{
+"id": "held_267",
+"split": "held-out",
+"repository": "swarmland/open-sldprt-read-solidworks-parts-without-solidw",
+"licence": "MIT",
+"path": "tests/fixtures/sw2022-open-shell/model.SLDPRT",
+"git_blob": "9ab2b5a2568fd70399ea8efd4cd4d1aef7e8775b",
+"url": "https://raw.githubusercontent.com/swarmland/open-sldprt-read-solidworks-parts-without-solidw/main/tests/fixtures/sw2022-open-shell/model.SLDPRT"
+},
+{
+"id": "held_268",
+"split": "held-out",
+"repository": "thejamesrhodes/Fly-Away-Rail-Guides",
+"licence": "Apache-2.0",
+"path": "Rocketry Fly Away Rail Guides/29mm Guide Right.SLDPRT",
+"git_blob": "c09461a027db254bec6366adb4968cbf86394a16",
+"url": "https://raw.githubusercontent.com/thejamesrhodes/Fly-Away-Rail-Guides/main/Rocketry%20Fly%20Away%20Rail%20Guides/29mm%20Guide%20Right.SLDPRT"
+},
+{
+"id": "held_269",
+"split": "held-out",
+"repository": "thejamesrhodes/Fly-Away-Rail-Guides",
+"licence": "Apache-2.0",
+"path": "Rocketry Fly Away Rail Guides/29mm Guide Left.SLDPRT",
+"git_blob": "02f895a8927f18e1c8214609aec1e151a4f88cc2",
+"url": "https://raw.githubusercontent.com/thejamesrhodes/Fly-Away-Rail-Guides/main/Rocketry%20Fly%20Away%20Rail%20Guides/29mm%20Guide%20Left.SLDPRT"
+},
+{
+"id": "held_270",
+"split": "held-out",
+"repository": "thejamesrhodes/Fly-Away-Rail-Guides",
+"licence": "Apache-2.0",
+"path": "Rocketry Fly Away Rail Guides/3mm Dia 300mm Length CF rod.SLDPRT",
+"git_blob": "28dde7185a3c01f7a88af5cb694f144d11e4f22e",
+"url": "https://raw.githubusercontent.com/thejamesrhodes/Fly-Away-Rail-Guides/main/Rocketry%20Fly%20Away%20Rail%20Guides/3mm%20Dia%20300mm%20Length%20CF%20rod.SLDPRT"
+},
+{
+"id": "held_271",
+"split": "held-out",
+"repository": "thejamesrhodes/Fly-Away-Rail-Guides",
+"licence": "Apache-2.0",
+"path": "Rocketry Fly Away Rail Guides/20mm_36mm Hinge.SLDPRT",
+"git_blob": "ee3a3ddab44b85debe72b03613df688cf66cc50c",
+"url": "https://raw.githubusercontent.com/thejamesrhodes/Fly-Away-Rail-Guides/main/Rocketry%20Fly%20Away%20Rail%20Guides/20mm_36mm%20Hinge.SLDPRT"
+},
+{
+"id": "held_272",
+"split": "held-out",
+"repository": "thejamesrhodes/Fly-Away-Rail-Guides",
+"licence": "Apache-2.0",
+"path": "Rocketry Fly Away Rail Guides/29mm Guide.SLDPRT",
+"git_blob": "dc258424d93e75aa9f4382741b2a797932092ad5",
+"url": "https://raw.githubusercontent.com/thejamesrhodes/Fly-Away-Rail-Guides/main/Rocketry%20Fly%20Away%20Rail%20Guides/29mm%20Guide.SLDPRT"
+},
+{
+"id": "dev_273",
+"split": "development",
+"repository": "tonykoop/ashiko-drum-workshop",
+"licence": "CC-BY-4.0",
+"path": "CAD/CNC Sled/Sliding Track.SLDPRT",
+"git_blob": "28124cd7d130f9348a2a3d757a3c33dd7f01c08e",
+"url": "https://raw.githubusercontent.com/tonykoop/ashiko-drum-workshop/main/CAD/CNC%20Sled/Sliding%20Track.SLDPRT"
+},
+{
+"id": "dev_274",
+"split": "development",
+"repository": "tonykoop/ashiko-drum-workshop",
+"licence": "CC-BY-4.0",
+"path": "CAD/CNC Sled/Wedges/40 Segment Wedge.SLDPRT",
+"git_blob": "ae68f937c7420c2a33e3cc7b30500aebb53ca362",
+"url": "https://raw.githubusercontent.com/tonykoop/ashiko-drum-workshop/main/CAD/CNC%20Sled/Wedges/40%20Segment%20Wedge.SLDPRT"
+},
+{
+"id": "dev_275",
+"split": "development",
+"repository": "tonykoop/ashiko-drum-workshop",
+"licence": "CC-BY-4.0",
+"path": "CAD/CNC Sled/Wedges/18 Segment Wedge.SLDPRT",
+"git_blob": "18b7721f8c3aa731c113ce799e25188c703b1c7c",
+"url": "https://raw.githubusercontent.com/tonykoop/ashiko-drum-workshop/main/CAD/CNC%20Sled/Wedges/18%20Segment%20Wedge.SLDPRT"
+},
+{
+"id": "dev_276",
+"split": "development",
+"repository": "tonykoop/ashiko-drum-workshop",
+"licence": "CC-BY-4.0",
+"path": "CAD/CNC Sled/Wedges/Universal Wedge B.SLDPRT",
+"git_blob": "2412b68685748054bbb729070c10c79ff2b54d0e",
+"url": "https://raw.githubusercontent.com/tonykoop/ashiko-drum-workshop/main/CAD/CNC%20Sled/Wedges/Universal%20Wedge%20B.SLDPRT"
+},
+{
+"id": "dev_277",
+"split": "development",
+"repository": "tonykoop/ashiko-drum-workshop",
+"licence": "CC-BY-4.0",
+"path": "docs/Ashiko Makers Club/Djembe/Bottom Stave Sketch.SLDPRT",
+"git_blob": "f18cc1f7b66f744db43354e81ed7eb0173ac797c",
+"url": "https://raw.githubusercontent.com/tonykoop/ashiko-drum-workshop/main/docs/Ashiko%20Makers%20Club/Djembe/Bottom%20Stave%20Sketch.SLDPRT"
+},
+{
+"id": "dev_278",
+"split": "development",
+"repository": "tonykoop/didgeridoo",
+"licence": "CC-BY-4.0",
+"path": "CAD/Didgeridoos/All Together Test.SLDPRT",
+"git_blob": "cfa7899046b29ee86fa04e9f4ddd41ca09f71a57",
+"url": "https://raw.githubusercontent.com/tonykoop/didgeridoo/main/CAD/Didgeridoos/All%20Together%20Test.SLDPRT"
+},
+{
+"id": "dev_279",
+"split": "development",
+"repository": "tonykoop/didgeridoo",
+"licence": "CC-BY-4.0",
+"path": "CAD/Didgeridoos/Small Block - Ash.SLDPRT",
+"git_blob": "45ed786823785769819e467b9632a7398e35d3e1",
+"url": "https://raw.githubusercontent.com/tonykoop/didgeridoo/main/CAD/Didgeridoos/Small%20Block%20-%20Ash.SLDPRT"
+},
+{
+"id": "dev_280",
+"split": "development",
+"repository": "tonykoop/didgeridoo",
+"licence": "CC-BY-4.0",
+"path": "CAD/Didgeridoos/All Together tersrt.SLDPRT",
+"git_blob": "99aeb670b2a5ba52771e704d05ed43e8314e693e",
+"url": "https://raw.githubusercontent.com/tonykoop/didgeridoo/main/CAD/Didgeridoos/All%20Together%20tersrt.SLDPRT"
+},
+{
+"id": "dev_281",
+"split": "development",
+"repository": "tonykoop/didgeridoo",
+"licence": "CC-BY-4.0",
+"path": "CAD/Didgeridoos/Small Block.SLDPRT",
+"git_blob": "b54bc66fec059e5a109015310581cea4cc41e614",
+"url": "https://raw.githubusercontent.com/tonykoop/didgeridoo/main/CAD/Didgeridoos/Small%20Block.SLDPRT"
+},
+{
+"id": "dev_282",
+"split": "development",
+"repository": "tonykoop/didgeridoo",
+"licence": "CC-BY-4.0",
+"path": "CAD/Didgeridoos/Assemblies/Stave B Temp 3.SLDPRT",
+"git_blob": "3396639fee8f543bd8bc733a645aa7ce310a5aea",
+"url": "https://raw.githubusercontent.com/tonykoop/didgeridoo/main/CAD/Didgeridoos/Assemblies/Stave%20B%20Temp%203.SLDPRT"
+},
+{
+"id": "held_283",
+"split": "held-out",
+"repository": "tonykoop/djembe",
+"licence": "CC-BY-4.0",
+"path": "CAD/Djembe/Djimbey C.SLDPRT",
+"git_blob": "f919bc869de91da1c0492dfd80dd5dd4dabe33cb",
+"url": "https://raw.githubusercontent.com/tonykoop/djembe/main/CAD/Djembe/Djimbey%20C.SLDPRT"
+},
+{
+"id": "held_284",
+"split": "held-out",
+"repository": "tonykoop/djembe",
+"licence": "CC-BY-4.0",
+"path": "CAD/Djembe/5degree 18 part 36 face.SLDPRT",
+"git_blob": "ce26a502415ba45af4f872e013a83cf249cacea2",
+"url": "https://raw.githubusercontent.com/tonykoop/djembe/main/CAD/Djembe/5degree%2018%20part%2036%20face.SLDPRT"
+},
+{
+"id": "held_285",
+"split": "held-out",
+"repository": "tonykoop/djembe",
+"licence": "CC-BY-4.0",
+"path": "CAD/Djembe/Djimbey A.SLDPRT",
+"git_blob": "be8f8c2f43fc3957bfee97e3aa7abd529de82203",
+"url": "https://raw.githubusercontent.com/tonykoop/djembe/main/CAD/Djembe/Djimbey%20A.SLDPRT"
+},
+{
+"id": "held_286",
+"split": "held-out",
+"repository": "tonykoop/djembe",
+"licence": "CC-BY-4.0",
+"path": "CAD/Djembe/Djimbey C-Cut-Extrude1.SLDPRT",
+"git_blob": "be7f0002db81d3fc0beaabbe1875b078c5ca5c9c",
+"url": "https://raw.githubusercontent.com/tonykoop/djembe/main/CAD/Djembe/Djimbey%20C-Cut-Extrude1.SLDPRT"
+},
+{
+"id": "held_287",
+"split": "held-out",
+"repository": "tonykoop/djembe",
+"licence": "CC-BY-4.0",
+"path": "CAD/Djembe/Djimbey B.SLDPRT",
+"git_blob": "d1d833626e8c2b6d267665f2d2e55a2e77893ac6",
+"url": "https://raw.githubusercontent.com/tonykoop/djembe/main/CAD/Djembe/Djimbey%20B.SLDPRT"
+},
+{
+"id": "held_288",
+"split": "held-out",
+"repository": "tonykoop/dundun",
+"licence": "CC-BY-4.0",
+"path": "CAD/Cylinder Drums/Cylinder Stave.SLDPRT",
+"git_blob": "32ec112f6f64b4ddf844b1845a9f44f3f2bfdd51",
+"url": "https://raw.githubusercontent.com/tonykoop/dundun/main/CAD/Cylinder%20Drums/Cylinder%20Stave.SLDPRT"
+},
+{
+"id": "held_289",
+"split": "held-out",
+"repository": "tonykoop/flutes",
+"licence": "CC-BY-4.0",
+"path": "CAD/Native American Flutes/Native Flute Gamma2.SLDPRT",
+"git_blob": "e90310d39a118e31059da515a6c4b2efd7ea707e",
+"url": "https://raw.githubusercontent.com/tonykoop/flutes/main/CAD/Native%20American%20Flutes/Native%20Flute%20Gamma2.SLDPRT"
+},
+{
+"id": "held_290",
+"split": "held-out",
+"repository": "tonykoop/flutes",
+"licence": "CC-BY-4.0",
+"path": "CAD/Native American Flutes/Native Flute Epsilon.SLDPRT",
+"git_blob": "f7754f56ef3344860cfa9fbe3e713ae45617e68b",
+"url": "https://raw.githubusercontent.com/tonykoop/flutes/main/CAD/Native%20American%20Flutes/Native%20Flute%20Epsilon.SLDPRT"
+},
+{
+"id": "held_291",
+"split": "held-out",
+"repository": "tonykoop/flutes",
+"licence": "CC-BY-4.0",
+"path": "CAD/Native American Flutes/Native Flute Alpha.SLDPRT",
+"git_blob": "84df8e1ad21d800b0fe2bcd6edf19800ba4c922f",
+"url": "https://raw.githubusercontent.com/tonykoop/flutes/main/CAD/Native%20American%20Flutes/Native%20Flute%20Alpha.SLDPRT"
+},
+{
+"id": "held_292",
+"split": "held-out",
+"repository": "tonykoop/flutes",
+"licence": "CC-BY-4.0",
+"path": "legacy/archive-2018/native-style-flutes/Native Flute Alpha.SLDPRT",
+"git_blob": "a5b19244468d302359771232592ba0ce9e419566",
+"url": "https://raw.githubusercontent.com/tonykoop/flutes/main/legacy/archive-2018/native-style-flutes/Native%20Flute%20Alpha.SLDPRT"
+},
+{
+"id": "held_293",
+"split": "held-out",
+"repository": "tonykoop/flutes",
+"licence": "CC-BY-4.0",
+"path": "CAD/Native American Flutes/Native Flute Alpha - Overblow Float.SLDPRT",
+"git_blob": "ff0909d4b81a22584844a35542d365432e8ca5de",
+"url": "https://raw.githubusercontent.com/tonykoop/flutes/main/CAD/Native%20American%20Flutes/Native%20Flute%20Alpha%20-%20Overblow%20Float.SLDPRT"
+},
+{
+"id": "held_294",
+"split": "held-out",
+"repository": "tonykoop/fujara",
+"licence": "CC-BY-4.0",
+"path": "CAD/labium-and-nest/G2FujaraFlue.SLDPRT",
+"git_blob": "e31e85c7efa7e7793f1a366eca55617e200d3fbc",
+"url": "https://raw.githubusercontent.com/tonykoop/fujara/main/CAD/labium-and-nest/G2FujaraFlue.SLDPRT"
+},
+{
+"id": "held_295",
+"split": "held-out",
+"repository": "tonykoop/fujara",
+"licence": "CC-BY-4.0",
+"path": "CAD/fujara-body/bottomtube.SLDPRT",
+"git_blob": "14f8ded5669aabd3c860a5b31ffc368048177d3c",
+"url": "https://raw.githubusercontent.com/tonykoop/fujara/main/CAD/fujara-body/bottomtube.SLDPRT"
+},
+{
+"id": "held_296",
+"split": "held-out",
+"repository": "tonykoop/fujara",
+"licence": "CC-BY-4.0",
+"path": "CAD/labium-and-nest/Cork.SLDPRT",
+"git_blob": "a4cd647cd94e615182098321be6f0c71229dae8a",
+"url": "https://raw.githubusercontent.com/tonykoop/fujara/main/CAD/labium-and-nest/Cork.SLDPRT"
+},
+{
+"id": "held_297",
+"split": "held-out",
+"repository": "tonykoop/fujara",
+"licence": "CC-BY-4.0",
+"path": "CAD/fujara-body/G2FujaraFluePlug.SLDPRT",
+"git_blob": "8214d9adb288278f898c74f78e0542e6264e8fcd",
+"url": "https://raw.githubusercontent.com/tonykoop/fujara/main/CAD/fujara-body/G2FujaraFluePlug.SLDPRT"
+},
+{
+"id": "held_298",
+"split": "held-out",
+"repository": "tonykoop/fujara",
+"licence": "CC-BY-4.0",
+"path": "CAD/labium-and-nest/G2Fujara_MouthpieceBottom.SLDPRT",
+"git_blob": "c2e9b3b264b13c6cfc88f124c98ac52ac290a055",
+"url": "https://raw.githubusercontent.com/tonykoop/fujara/main/CAD/labium-and-nest/G2Fujara_MouthpieceBottom.SLDPRT"
+},
+{
+"id": "held_299",
+"split": "held-out",
+"repository": "trandangtrungduc/ArmRobot3DOF",
+"licence": "MIT",
+"path": "CodeMatlabAndSimulink/VB_A_Basect.SLDPRT",
+"git_blob": "9183b3bac8b6f365003a5a6dc9bdb451e38b8c1b",
+"url": "https://raw.githubusercontent.com/trandangtrungduc/ArmRobot3DOF/master/CodeMatlabAndSimulink/VB_A_Basect.SLDPRT"
+},
+{
+"id": "held_300",
+"split": "held-out",
+"repository": "trandangtrungduc/ArmRobot3DOF",
+"licence": "MIT",
+"path": "CodeMatlabAndSimulink/Arm1ct.SLDPRT",
+"git_blob": "db55a5392a6690d8ae7f28dc4f63160cbe97c3d3",
+"url": "https://raw.githubusercontent.com/trandangtrungduc/ArmRobot3DOF/master/CodeMatlabAndSimulink/Arm1ct.SLDPRT"
+},
+{
+"id": "held_301",
+"split": "held-out",
+"repository": "trandangtrungduc/ArmRobot3DOF",
+"licence": "MIT",
+"path": "CodeMatlabAndSimulink/Wristnew.SLDPRT",
+"git_blob": "10d9d29b8654974016e9c6488c945d6dac8b18c1",
+"url": "https://raw.githubusercontent.com/trandangtrungduc/ArmRobot3DOF/master/CodeMatlabAndSimulink/Wristnew.SLDPRT"
+},
+{
+"id": "held_302",
+"split": "held-out",
+"repository": "trandangtrungduc/ArmRobot3DOF",
+"licence": "MIT",
+"path": "CodeMatlabAndSimulink/Rotator1ct.SLDPRT",
+"git_blob": "53f3f9fc69b1d6e850e9dec24cab522e44e2afad",
+"url": "https://raw.githubusercontent.com/trandangtrungduc/ArmRobot3DOF/master/CodeMatlabAndSimulink/Rotator1ct.SLDPRT"
+},
+{
+"id": "held_303",
+"split": "held-out",
+"repository": "trandangtrungduc/ArmRobot3DOF",
+"licence": "MIT",
+"path": "CodeMatlabAndSimulink/Arm2ct.SLDPRT",
+"git_blob": "0df2362fcd4e145367013c418cc2abdf5b78a183",
+"url": "https://raw.githubusercontent.com/trandangtrungduc/ArmRobot3DOF/master/CodeMatlabAndSimulink/Arm2ct.SLDPRT"
+},
+{
+"id": "dev_304",
+"split": "development",
+"repository": "tszyihuang/Robotic-arm-1",
+"licence": "MIT",
+"path": "抓手模型/传动齿.SLDPRT",
+"git_blob": "a7b8549f77a63148106606d225f5f82f9e2936f7",
+"url": "https://raw.githubusercontent.com/tszyihuang/Robotic-arm-1/main/%E6%8A%93%E6%89%8B%E6%A8%A1%E5%9E%8B/%E4%BC%A0%E5%8A%A8%E9%BD%BF.SLDPRT"
+},
+{
+"id": "dev_305",
+"split": "development",
+"repository": "tszyihuang/Robotic-arm-1",
+"licence": "MIT",
+"path": "抓手模型/servo.sldprt",
+"git_blob": "607da129c2bce3a817f993235dfa9d61be9127fc",
+"url": "https://raw.githubusercontent.com/tszyihuang/Robotic-arm-1/main/%E6%8A%93%E6%89%8B%E6%A8%A1%E5%9E%8B/servo.sldprt"
+},
+{
+"id": "dev_306",
+"split": "development",
+"repository": "tszyihuang/Robotic-arm-1",
+"licence": "MIT",
+"path": "主臂模型/传动大臂.SLDPRT",
+"git_blob": "8d508ff5cbc81a213c0a0d55138d177c80a4cc9f",
+"url": "https://raw.githubusercontent.com/tszyihuang/Robotic-arm-1/main/%E4%B8%BB%E8%87%82%E6%A8%A1%E5%9E%8B/%E4%BC%A0%E5%8A%A8%E5%A4%A7%E8%87%82.SLDPRT"
+},
+{
+"id": "dev_307",
+"split": "development",
+"repository": "tszyihuang/Robotic-arm-1",
+"licence": "MIT",
+"path": "主臂模型/传动小臂.SLDPRT",
+"git_blob": "54b8e1e94ca6ce4f18339b4c1837725248b510d3",
+"url": "https://raw.githubusercontent.com/tszyihuang/Robotic-arm-1/main/%E4%B8%BB%E8%87%82%E6%A8%A1%E5%9E%8B/%E4%BC%A0%E5%8A%A8%E5%B0%8F%E8%87%82.SLDPRT"
+},
+{
+"id": "dev_308",
+"split": "development",
+"repository": "tszyihuang/Robotic-arm-1",
+"licence": "MIT",
+"path": "主臂模型/挡板.SLDPRT",
+"git_blob": "a20a2af9e0cc311ca1f75274200814a92b9c4176",
+"url": "https://raw.githubusercontent.com/tszyihuang/Robotic-arm-1/main/%E4%B8%BB%E8%87%82%E6%A8%A1%E5%9E%8B/%E6%8C%A1%E6%9D%BF.SLDPRT"
+},
+{
+"id": "held_309",
+"split": "held-out",
+"repository": "xarial/codestack",
+"licence": "MIT",
+"path": "solidworks-api/document/macro-feature/multi-extrude/MacroFeatureMultiExtrude.SLDPRT",
+"git_blob": "9f2ca84f157c911a9e24ae13d81ae93077c1c9ee",
+"url": "https://raw.githubusercontent.com/xarial/codestack/master/solidworks-api/document/macro-feature/multi-extrude/MacroFeatureMultiExtrude.SLDPRT"
+},
+{
+"id": "held_310",
+"split": "held-out",
+"repository": "xarial/codestack",
+"licence": "MIT",
+"path": "solidworks-api/getting-started/scripts/power-shell/model-generator/template.SLDPRT",
+"git_blob": "fde13b70edd9469387f79ab5851178239221aea7",
+"url": "https://raw.githubusercontent.com/xarial/codestack/master/solidworks-api/getting-started/scripts/power-shell/model-generator/template.SLDPRT"
+},
+{
+"id": "held_311",
+"split": "held-out",
+"repository": "xarial/codestack",
+"licence": "MIT",
+"path": "solidworks-api/document/selection/api-only-selection/extrude-selection-example.SLDPRT",
+"git_blob": "7d1decbfff343a9c2ad78e28ddcb1590d773ec9b",
+"url": "https://raw.githubusercontent.com/xarial/codestack/master/solidworks-api/document/selection/api-only-selection/extrude-selection-example.SLDPRT"
+},
+{
+"id": "held_312",
+"split": "held-out",
+"repository": "xarial/codestack",
+"licence": "MIT",
+"path": "solidworks-api/document/tracking-objects/tracking-ids/tracking-ids-sample.SLDPRT",
+"git_blob": "0906ac56d4613c13a08cc3179d0aef910c2e214c",
+"url": "https://raw.githubusercontent.com/xarial/codestack/master/solidworks-api/document/tracking-objects/tracking-ids/tracking-ids-sample.SLDPRT"
+},
+{
+"id": "held_313",
+"split": "held-out",
+"repository": "xarial/codestack",
+"licence": "MIT",
+"path": "solidworks-api/geometry/precise-bounding-box/bbox-precision.SLDPRT",
+"git_blob": "660a4188dd8875490e50e33ca764d566d2a47b38",
+"url": "https://raw.githubusercontent.com/xarial/codestack/master/solidworks-api/geometry/precise-bounding-box/bbox-precision.SLDPRT"
+}
+]

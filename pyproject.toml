@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cad2freecad"
+version = "0.2.0"
+description = "Migrate Fusion 360 and SolidWorks parts to FreeCAD with an editable history"
+readme = "README.md"
+license = "LGPL-2.1-or-later"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+keywords = ["FreeCAD", "CAD", "Fusion 360", "SolidWorks", "f3d", "sldprt", "migration"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+requires-python = ">=3.9"
+
+[project.scripts]
+cad2freecad = "cad2freecad.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["cad2freecad"]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>cad2freecad</name>
+  <description>Open Fusion 360 and SolidWorks parts with an editable PartDesign history</description>
+  <version>0.2.0</version>
+  <date>2026-12-11</date>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <freecadmin>26.3.0</freecadmin>
+  <content>
+    <other>
+      <name>cad2freecad</name>
+      <subdirectory>./</subdirectory>
+    </other>
+  </content>
+</package>
